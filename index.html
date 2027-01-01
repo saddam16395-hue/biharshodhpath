@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bihar Shodh Path (बिहार शोध पथ) - A Half-Yearly Peer-Reviewed, Refereed & Open-Access Research Journal of Social Sciences.">
 <title>Bihar Shodh Path (बिहार शोध पथ) | Social Science Research Journal</title>
 <style>
 *{box-sizing:border-box;scroll-behavior:smooth}
@@ -19,11 +20,17 @@ header p{margin:0 auto 14px;max-width:700px;color:#e2e8f0;font-size:.98rem}
 nav{background:#1e293b;position:sticky;top:0;z-index:999;box-shadow:0 3px 8px rgba(0,0,0,.15)}
 .nav-wrap{max-width:1100px;margin:0 auto;display:flex;overflow-x:auto;white-space:nowrap;justify-content:center}
 @media(max-width:768px){.nav-wrap{justify-content:flex-start}}
-.nav-wrap a{color:#fff;text-decoration:none;padding:13px 15px;font-size:.9rem;font-weight:600}
+.nav-wrap a{color:#fff;text-decoration:none;padding:13px 15px;font-size:.9rem;font-weight:600;transition:0.2s}
 .nav-wrap a:hover{background:#991b1b;color:#fde047}
-.ticker{background:#fef3c7;border-bottom:1px solid #f59e0b;padding:8px 15px;display:flex;align-items:center;gap:10px}
-.tag{background:#991b1b;color:#fff;padding:3px 9px;font-size:.78rem;font-weight:700;border-radius:3px;white-space:nowrap}
-marquee{font-weight:600;color:#7f1d1d;font-size:.92rem}
+
+/* Modern CSS Ticker (Marquee replacement) */
+.ticker{background:#fef3c7;border-bottom:1px solid #f59e0b;padding:8px 15px;display:flex;align-items:center;gap:12px;overflow:hidden}
+.tag{background:#991b1b;color:#fff;padding:3px 9px;font-size:.78rem;font-weight:700;border-radius:3px;white-space:nowrap;z-index:2}
+.ticker-wrap{overflow:hidden;white-space:nowrap;flex:1}
+.ticker-text{display:inline-block;padding-left:100%;animation:scroll-left 22s linear infinite;font-weight:600;color:#7f1d1d;font-size:.92rem}
+.ticker-wrap:hover .ticker-text{animation-play-state:paused}
+@keyframes scroll-left{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
+
 .container{max-width:1100px;margin:25px auto;padding:0 15px}
 .box{background:#fff;padding:24px;margin-bottom:24px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.05);border-top:4px solid #991b1b}
 .title{color:#7f1d1d;border-bottom:2px solid #e2e8f0;padding-bottom:8px;margin:0 0 16px;font-size:1.38rem}
@@ -46,16 +53,19 @@ th{background:#f8fafc;color:#7f1d1d;width:42%}
 .mcard{background:#f8fafc;border:1px solid #e2e8f0;border-top:3px solid #0f172a;padding:15px;border-radius:6px}
 .mcard h5{margin:0 0 5px;font-size:1.02rem;color:#7f1d1d}
 .mcard p{margin:0;font-size:.88rem;color:#475569}
-.btn{display:inline-block;background:#991b1b;color:#fff;padding:11px 22px;border-radius:5px;text-decoration:none;font-weight:700;font-size:.92rem;margin-top:8px}
+.btn{display:inline-block;background:#991b1b;color:#fff;padding:11px 22px;border-radius:5px;text-decoration:none;font-weight:700;font-size:.92rem;margin-top:8px;transition:0.2s}
 .btn:hover{background:#7f1d1d}
 .btn-blue{background:#1d4ed8}
+.btn-blue:hover{background:#1e40af}
 footer{background:#0f172a;color:#cbd5e1;padding:35px 20px 18px;margin-top:35px;border-top:4px solid #fbbf24;font-size:.9rem}
 .fgrid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;padding-bottom:20px;border-bottom:1px solid #334155}
 .fgrid h4{color:#fbbf24;margin:0 0 10px}
 .flinks{list-style:none;padding:0;margin:0}
 .flinks li{margin-bottom:6px}
 .flinks a{color:#cbd5e1;text-decoration:none}
+.flinks a:hover{color:#fbbf24}
 .copy{text-align:center;padding-top:15px;font-size:.85rem;color:#94a3b8}
+.visitor-box{margin-bottom:12px;display:inline-block;background:#1e293b;border:1px solid #fbbf24;padding:6px 16px;border-radius:20px;color:#fef08a;font-weight:bold;font-size:0.95rem}
 </style>
 </head>
 <body>
@@ -66,7 +76,7 @@ footer{background:#0f172a;color:#cbd5e1;padding:35px 20px 18px;margin-top:35px;b
 </div>
 
 <header id="home">
-<img src="image_d5ab2460.png" alt="Bihar Shodh Path Logo" class="logo">
+<img src="image_d5ab2460.png" alt="Bihar Shodh Path Logo" class="logo" onerror="this.style.display='none'">
 <h1>BIHAR SHODH PATH</h1>
 <h2>बिहार शोध पथ</h2>
 <p>A Half-Yearly Peer-Reviewed, Refereed &amp; Open-Access Research Journal of Social Sciences</p>
@@ -92,7 +102,9 @@ footer{background:#0f172a;color:#cbd5e1;padding:35px 20px 18px;margin-top:35px;b
 
 <div class="ticker">
 <span class="tag">CALL FOR PAPERS</span>
-<marquee>📢 बिहार शोध पथ (Vol. 1, Issue 1: जनवरी – जून 2027) के आगामी छमाही अंक हेतु सामाजिक विज्ञान (हिंदी एवं अंग्रेजी) के मौलिक शोध पत्र आमंत्रित हैं। अपना शोध पत्र editor@biharshodhpath.in पर भेजें।</marquee>
+<div class="ticker-wrap">
+<span class="ticker-text">📢 बिहार शोध पथ (Vol. 1, Issue 1: जनवरी – जून 2027) के आगामी छमाही अंक हेतु सामाजिक विज्ञान (हिंदी एवं अंग्रेजी) के मौलिक शोध पत्र आमंत्रित हैं। अपना शोध पत्र editor@biharshodhpath.in पर भेजें।</span>
+</div>
 </div>
 
 <div class="container">
@@ -206,7 +218,7 @@ footer{background:#0f172a;color:#cbd5e1;padding:35px 20px 18px;margin-top:35px;b
 <div class="box" id="submit">
 <h3 class="title">Submit Research Paper</h3>
 <p>अपना शोध पत्र (MS Word) सीधे <a href="mailto:editor@biharshodhpath.in" style="color:#991b1b;font-weight:700">editor@biharshodhpath.in</a> पर ईमेल करें या Google Form से अपलोड करें:</p>
-<a href="https://google.com" target="_blank" class="btn btn-blue">📄 Upload Paper via Google Form</a>
+<a href="https://google.com" target="_blank" rel="noopener noreferrer" class="btn btn-blue">📄 Upload Paper via Google Form</a>
 </div>
 </div>
 
@@ -219,36 +231,42 @@ footer{background:#0f172a;color:#cbd5e1;padding:35px 20px 18px;margin-top:35px;b
 <div><h4>Journal Info</h4><p><strong>Bihar Shodh Path (बिहार शोध पथ)</strong><br>Half-Yearly Social Science Journal<br>URL: https://biharshodhpath.in</p></div>
 </div>
 <div class="copy">
-    <div style="margin-bottom:10px; display:inline-block; background:#1e293b; border:1px solid #fbbf24; padding:6px 16px; border-radius:20px; color:#fef08a; font-weight:bold; font-size:0.95rem;">
+    <div class="visitor-box">
         👁️ Total Visitors (कुल दर्शक): <span id="visitor-count" style="color:#ffffff;">...</span>
     </div>
     <div>Copyright &copy; 2027 Bihar Shodh Path (बिहार शोध पथ). All Rights Reserved.</div>
 </div>
-
-<script>
-    fetch('https://counterapi.dev')
-        .then(res => res.json())
-        .then(data => {
-            document.getElementById('visitor-count').innerText = data.count;
-        })
-        .catch(() => {document.getElementById('visitor-count').innerText = "1";
-        });
-</script>
-        </div>
-    <div>Copyright &copy; 2027 Bihar Shodh Path (बिहार शोध पथ). All Rights Reserved.</div>
-</div>
-
-<script>
-    fetch('https://counterapi.dev')
-        .then(res => res.json())
-        .then(data => {
-            document.getElementById('visitor-count').innerText = data.count;
-        })
-        .catch(() => {
-            document.getElementById('visitor-count').innerText = "100+";
-        });
-</script>
 </footer>
+
+<script>
+    (function() {
+        const countEl = document.getElementById('visitor-count');
+        const apiUrl = 'https://api.counterapi.dev/v1/biharshodhpath/visits/up';
+
+        fetch(apiUrl)
+            .then(response => {
+                if (!response.ok) throw new Error('Network error');
+                return response.json();
+            })
+            .then(data => {
+                if (data && typeof data.count === 'number') {
+                    countEl.innerText = data.count.toLocaleString('en-IN');
+                } else {
+                    throw new Error('Invalid data');
+                }
+            })
+            .catch(() => {
+                // Fallback: यदि API लोड न हो तो लोकल स्टोरेज का उपयोग करे
+                let localCount = parseInt(localStorage.getItem('bsp_visitor_count') || '101', 10);
+                if (!sessionStorage.getItem('bsp_visited')) {
+                    localCount += 1;
+                    localStorage.setItem('bsp_visitor_count', localCount);
+                    sessionStorage.setItem('bsp_visited', 'true');
+                }
+                countEl.innerText = localCount.toLocaleString('en-IN');
+            });
+    })();
+</script>
 
 </body>
 </html>
