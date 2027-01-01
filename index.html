@@ -261,6 +261,130 @@
             color: var(--gold-light); font-weight: 700; font-size: 0.95rem; margin-bottom: 12px;
         }
         .visitor-pill span { color: #fff; font-size: 1.05rem; }
+
+        /* Unique Current Issue Showcase & Front Page Preview */
+        .issue-showcase {
+            display: grid;
+            grid-template-columns: 230px 1fr;
+            gap: 26px;
+            background: linear-gradient(135deg, #fffdf9 0%, #fff1f2 100%);
+            border: 1px solid #fecdd3;
+            border-left: 5px solid var(--gold);
+            border-radius: 10px;
+            padding: 22px;
+            margin-bottom: 22px;
+            align-items: center;
+        }
+        @media (max-width: 720px) {
+            .issue-showcase {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .issue-cover-wrap {
+                margin: 0 auto;
+            }
+            .issue-meta-badges {
+                justify-content: center;
+            }
+        }
+        .issue-cover-wrap {
+            position: relative;
+            width: 220px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 12px 24px rgba(107, 17, 17, 0.25);
+            border: 3px solid var(--gold);
+            background: var(--primary-dark);
+            cursor: pointer;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .issue-cover-wrap:hover {
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 16px 32px rgba(107, 17, 17, 0.35);
+        }
+        .issue-cover-wrap img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .cover-zoom-badge {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(15, 23, 42, 0.85);
+            color: var(--gold-light);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 6px;
+            text-align: center;
+            letter-spacing: 0.3px;
+        }
+        .issue-details h4 {
+            font-family: 'Merriweather', 'Noto Sans Devanagari', serif;
+            color: var(--primary);
+            font-size: 1.35rem;
+            margin-bottom: 6px;
+        }
+        .issue-meta-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 10px 0 14px;
+        }
+        .meta-chip {
+            background: var(--white);
+            border: 1px solid var(--border);
+            color: var(--slate);
+            padding: 4px 11px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+        /* Lightbox Modal for Full Cover View */
+        .cover-modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.88);
+            backdrop-filter: blur(4px);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .cover-modal.open {
+            display: flex;
+        }
+        .cover-modal-content {
+            position: relative;
+            max-width: 520px;
+            width: 100%;
+            text-align: center;
+        }
+        .cover-modal-content img {
+            width: 100%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 8px;
+            border: 3px solid var(--gold);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+        .cover-modal-close {
+            position: absolute;
+            top: -14px;
+            right: -14px;
+            background: var(--primary);
+            color: #fff;
+            border: 2px solid var(--gold);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            line-height: 1;
+        }
     </style>
 </head>
 <body>
@@ -272,7 +396,7 @@
                 <span>📞 <a href="tel:+919122762929">+91-9122762929</a></span>
             </div>
             <div class="topbar-badges">
-                <span><strong>ISSN:</strong> Applied (आवेदित)</span>
+                <span><strong>e-ISSN:</strong> Applied (Online Only)</span>
                 <span><strong>Access:</strong> Open Access (CC BY 4.0)</span>
             </div>
         </div>
@@ -291,6 +415,7 @@
                 <span class="pill">📚 Social Sciences Only</span>
                 <span class="pill">📅 Half-Yearly (Jan–Jun &amp; Jul–Dec)</span>
                 <span class="pill">🌐 Hindi &amp; English</span>
+                <span class="pill">💻 Online Only (e-Print)</span>
                 <span class="pill">✅ COPE Compliant</span>
             </div>
         </div>
@@ -348,12 +473,12 @@
                     <tr><th>Journal Title</th><td><strong>Bihar Shodh Path (बिहार शोध पथ)</strong></td></tr>
                     <tr><th>Short Name</th><td>BSP</td></tr>
                     <tr><th>Year of Starting</th><td>2027</td></tr>
-                    <tr><th>ISSN Status</th><td>Applied (आवेदित)</td></tr>
+                    <tr><th>e-ISSN Status</th><td>Applied (आवेदित - Online Only)</td></tr>
                     <tr><th>Subject Category</th><td>Social Sciences Only</td></tr>
                     <tr><th>Frequency</th><td>Half-Yearly (Jan–Jun &amp; Jul–Dec)</td></tr>
                     <tr><th>Languages</th><td>Hindi &amp; English</td></tr>
                     <tr><th>Review Process</th><td>Double-Blind Peer Review</td></tr>
-                    <tr><th>Format &amp; Access</th><td>Online Open Access (CC BY 4.0)</td></tr>
+                    <tr><th>Mode / Format</th><td><strong>Online Only (e-Print / e-Journal)</strong><br>Open Access (CC BY 4.0)</td></tr>
                     <tr><th>Editor-in-Chief</th><td>Dr. Saddam Hussain</td></tr>
                     <tr><th>Publisher</th><td>Bihar Shodh Path, Saran (Bihar)</td></tr>
                     <tr><th>Official Website</th><td>https://biharshodhpath.in</td></tr>
@@ -488,6 +613,7 @@
                 <button class="tab-btn" onclick="openTab(event, 'tab-plagiarism')">Plagiarism Policy</button>
                 <button class="tab-btn" onclick="openTab(event, 'tab-copyright')">Open Access &amp; Copyright</button>
                 <button class="tab-btn" onclick="openTab(event, 'tab-retraction')">Correction &amp; Privacy</button>
+                <button class="tab-btn" onclick="openTab(event, 'tab-archiving')">Digital Archiving (e-Journal)</button>
             </div>
 
             <div id="tab-ethics" class="tab-panel active">
@@ -557,6 +683,17 @@
                     <li><strong>Privacy Statement:</strong> Names, email addresses, and phone numbers collected through this site are used strictly for the journal's academic and communication purposes and are never sold or shared with third parties.</li>
                 </ul>
             </div>
+
+            <div id="tab-archiving" class="tab-panel">
+                <h4>डिजिटल संरक्षण एवं ऑनलाइन आर्काइविंग नीति (Digital Archiving &amp; Preservation Policy)</h4>
+                <p><strong>Bihar Shodh Path</strong> is strictly an <strong>Online-Only (e-Print / e-Journal)</strong> publication. To ensure permanent accessibility of all published research papers, the journal follows these e-publishing practices:</p>
+                <ul class="policy-list">
+                    <li><strong>Permanent Open Access:</strong> Every published volume, issue, and individual article is permanently hosted online in downloadable PDF format at <em>https://biharshodhpath.in</em> without any subscription paywall.</li>
+                    <li><strong>Backup &amp; Preservation:</strong> Regular cloud backups of all published issues and metadata are maintained to protect against data loss or website downtime.</li>
+                    <li><strong>DOI &amp; Metadata Readiness:</strong> Each article carries standardized bibliographic metadata (Title, Authors, Abstract, Keywords, Volume, Issue, and Roman/English References) suitable for academic indexing (Google Scholar, DOAJ, Crossref).</li>
+                    <li><strong>No Print Edition:</strong> The journal does not issue a physical print version; all official copies are issued digitally as e-Prints with full citation details.</li>
+                </ul>
+            </div>
         </div>
 
         <div class="grid-2">
@@ -597,22 +734,51 @@
         </div>
 
         <div class="card-box" id="archives">
-            <h3 class="section-title">Archives &amp; Current Issue (प्रकाशित अंक)</h3>
+            <h3 class="section-title">Current Issue &amp; Archives (आगामी एवं प्रकाशित अंक)</h3>
+            <p class="section-subtitle">Bihar Shodh Path के प्रथम ऑनलाइन (e-Print) अंक का आवरण पृष्ठ (Front Page) एवं वर्तमान स्थिति।</p>
+
+            <div class="issue-showcase">
+                <div class="issue-cover-wrap" onclick="openCoverModal()" title="कवर पेज बड़ा करके देखें">
+                    <img src="cover-vol1-issue1.png" alt="Bihar Shodh Path Vol 1 Issue 1 Cover Page" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 420%22><rect width=%22300%22 height=%22420%22 fill=%22%236b1111%22/><rect x=%2212%22 y=%2212%22 width=%22276%22 height=%22396%22 fill=%22none%22 stroke=%22%23d4af37%22 stroke-width=%224%22/><text x=%22150%22 y=%22155%22 font-family=%22serif%22 font-size=%2222%22 font-weight=%22bold%22 fill=%22%23fde047%22 text-anchor=%22middle%22>BIHAR SHODH PATH</text><text x=%22150%22 y=%22195%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>बिहार शोध पथ</text><text x=%22150%22 y=%22260%22 font-family=%22sans-serif%22 font-size=%2214%22 fill=%22%23d4af37%22 text-anchor=%22middle%22>Vol. 1, Issue 1</text><text x=%22150%22 y=%22285%22 font-family=%22sans-serif%22 font-size=%2212%22 fill=%22%23fef3c7%22 text-anchor=%22middle%22>January – June 2027</text></svg>';">
+                    <div class="cover-zoom-badge">🔍 बड़ा करके देखें (Zoom)</div>
+                </div>
+
+                <div class="issue-details">
+                    <span class="status-badge" style="margin-bottom:8px;">● Call for Papers Open (शोध पत्र आमंत्रण जारी)</span>
+                    <h4>Volume 1, Issue 1 (जनवरी – जून 2027)</h4>
+                    <p>सामाजिक विज्ञान के मौलिक, अप्रकाशित एवं पीयर-रिव्यूड शोध पत्रों हेतु प्रथम ऑनलाइन (<strong>e-Print</strong>) अंक के लिए सबमिशन खुला है। कवर पेज पर क्लिक करके आप पूरा आवरण पृष्ठ देख सकते हैं।</p>
+                    <div class="issue-meta-badges">
+                        <span class="meta-chip">💻 Online Only (e-Print)</span>
+                        <span class="meta-chip">🌐 Hindi &amp; English</span>
+                        <span class="meta-chip">📑 Social Sciences</span>
+                        <span class="meta-chip">🔓 Open Access (CC BY 4.0)</span>
+                    </div>
+                    <div class="btn-group">
+                        <a href="#submit" class="btn">Submit Paper for This Issue →</a>
+                        <button type="button" class="btn btn-gold" onclick="openCoverModal()">👁 View Full Front Page</button>
+                    </div>
+                </div>
+            </div>
+
             <table class="archive-table">
                 <thead>
                     <tr>
                         <th>Volume &amp; Issue</th>
                         <th>Publication Period</th>
+                        <th>Front Page</th>
                         <th>Status</th>
                         <th>Action</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td><strong>Vol. 1, Issue 1</strong></td>
+                        <td><strong>Vol. 1, Issue 1</strong><br><span style="font-size:0.83rem;color:var(--muted);">Online e-Print Edition</span></td>
                         <td>January – June 2027</td>
+                        <td><button type="button" onclick="openCoverModal()" style="background:none;border:none;color:#1d4ed8;font-weight:700;cursor:pointer;text-decoration:underline;font-size:0.9rem;">📄 Front Page देखें</button></td>
                         <td><span class="status-badge">Call for Papers Open</span></td>
-                        <td><a href="#submit" style="color:var(--primary);font-weight:700;text-decoration:none;">Submit Paper →</a></td>
+                        <td>
+                            <a href="#submit" style="color:var(--primary);font-weight:700;text-decoration:none;">Submit Paper →</a>
+                        </td>
                     </tr>
                 </tbody>
             </table>
@@ -645,7 +811,7 @@
             <div>
                 <h4>Journal Information</h4>
                 <p><strong>Bihar Shodh Path (बिहार शोध पथ)</strong><br>
-                Half-Yearly Peer-Reviewed Research Journal<br>
+                Half-Yearly Online (e-Print) Research Journal<br>
                 Subject: Social Sciences Only<br>
                 URL: https://biharshodhpath.in<br>
                 License: CC BY 4.0 Open Access</p>
@@ -695,6 +861,25 @@
                     countEl.innerText = localCount.toLocaleString('en-IN');
                 });
         })();
+    </script>
+
+    <!-- Full Front Page Modal -->
+    <div id="coverModal" class="cover-modal" onclick="closeCoverModal(event)">
+        <div class="cover-modal-content">
+            <button type="button" class="cover-modal-close" onclick="closeCoverModal()" aria-label="Close">&times;</button>
+            <img src="cover-vol1-issue1.png" alt="Bihar Shodh Path Vol 1 Issue 1 Full Cover Page" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 420%22><rect width=%22300%22 height=%22420%22 fill=%22%236b1111%22/><rect x=%2212%22 y=%2212%22 width=%22276%22 height=%22396%22 fill=%22none%22 stroke=%22%23d4af37%22 stroke-width=%224%22/><text x=%22150%22 y=%22155%22 font-family=%22serif%22 font-size=%2222%22 font-weight=%22bold%22 fill=%22%23fde047%22 text-anchor=%22middle%22>BIHAR SHODH PATH</text><text x=%22150%22 y=%22195%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>बिहार शोध पथ</text><text x=%22150%22 y=%22260%22 font-family=%22sans-serif%22 font-size=%2214%22 fill=%22%23d4af37%22 text-anchor=%22middle%22>Vol. 1, Issue 1</text><text x=%22150%22 y=%22285%22 font-family=%22sans-serif%22 font-size=%2212%22 fill=%22%23fef3c7%22 text-anchor=%22middle%22>January – June 2027</text></svg>';">
+        </div>
+    </div>
+
+    <script>
+        function openCoverModal() {
+            document.getElementById('coverModal').classList.add('open');
+        }
+        function closeCoverModal(e) {
+            if (!e || e.target.id === 'coverModal' || e.target.classList.contains('cover-modal-close')) {
+                document.getElementById('coverModal').classList.remove('open');
+            }
+        }
     </script>
 </body>
 </html>
