@@ -37,7 +37,6 @@
             font-size: 15.5px;
         }
 
-        /* Top Utility Bar */
         .topbar {
             background: var(--dark);
             color: #e2e8f0;
@@ -54,16 +53,10 @@
             flex-wrap: wrap;
             gap: 10px;
         }
-        .topbar a {
-            color: var(--gold-light);
-            text-decoration: none;
-            font-weight: 600;
-            transition: opacity 0.2s;
-        }
+        .topbar a { color: var(--gold-light); text-decoration: none; font-weight: 600; transition: opacity 0.2s; }
         .topbar a:hover { opacity: 0.85; text-decoration: underline; }
         .topbar-badges { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
 
-        /* Hero Header */
         header {
             background: radial-gradient(circle at top right, #881337 0%, var(--primary) 45%, var(--primary-dark) 100%);
             color: var(--white);
@@ -74,326 +67,134 @@
         }
         .header-inner { max-width: 1050px; margin: 0 auto; }
         .logo-wrap {
-            width: 120px;
-            height: 120px;
-            margin: 0 auto 16px;
-            border-radius: 50%;
-            background: var(--white);
-            padding: 5px;
-            border: 3px solid var(--gold);
+            width: 120px; height: 120px; margin: 0 auto 16px; border-radius: 50%;
+            background: var(--white); padding: 5px; border: 3px solid var(--gold);
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
+            display: flex; align-items: center; justify-content: center; overflow: hidden;
         }
         .logo-wrap img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
-        .logo-fallback {
-            font-family: 'Merriweather', serif;
-            font-weight: 900;
-            font-size: 2rem;
-            color: var(--primary);
-            letter-spacing: 1px;
-        }
+        .logo-fallback { font-family: 'Merriweather', serif; font-weight: 900; font-size: 2rem; color: var(--primary); letter-spacing: 1px; }
         header h1 {
-            font-family: 'Merriweather', serif;
-            font-size: clamp(1.9rem, 4vw, 2.85rem);
-            letter-spacing: 1.5px;
-            margin-bottom: 6px;
-            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+            font-family: 'Merriweather', serif; font-size: clamp(1.9rem, 4vw, 2.85rem);
+            letter-spacing: 1.5px; margin-bottom: 6px; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
         }
         header h2 {
-            font-family: 'Noto Sans Devanagari', sans-serif;
-            font-size: clamp(1.3rem, 2.8vw, 1.85rem);
-            color: var(--gold-light);
-            font-weight: 700;
-            margin-bottom: 12px;
+            font-family: 'Noto Sans Devanagari', sans-serif; font-size: clamp(1.3rem, 2.8vw, 1.85rem);
+            color: var(--gold-light); font-weight: 700; margin-bottom: 12px;
         }
-        header .tagline {
-            max-width: 780px;
-            margin: 0 auto 20px;
-            color: #f1f5f9;
-            font-size: 1.02rem;
-            opacity: 0.95;
-        }
-        .header-pills {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
+        header .tagline { max-width: 780px; margin: 0 auto 20px; color: #f1f5f9; font-size: 1.02rem; opacity: 0.95; }
+        .header-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
         .pill {
-            background: rgba(255, 255, 255, 0.12);
-            border: 1px solid rgba(212, 175, 55, 0.8);
-            color: #fef3c7;
-            padding: 6px 15px;
-            border-radius: 999px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            backdrop-filter: blur(4px);
+            background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(212, 175, 55, 0.8);
+            color: #fef3c7; padding: 6px 15px; border-radius: 999px; font-size: 0.85rem;
+            font-weight: 600; backdrop-filter: blur(4px);
         }
 
-        /* Sticky Navigation */
-        nav {
-            background: var(--slate);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
-        }
+        nav { background: var(--slate); position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18); }
         .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            overflow-x: auto;
-            white-space: nowrap;
-            scrollbar-width: none;
+            max-width: 1200px; margin: 0 auto; display: flex; justify-content: center;
+            align-items: center; overflow-x: auto; white-space: nowrap; scrollbar-width: none;
         }
         .nav-inner::-webkit-scrollbar { display: none; }
         .nav-inner a {
-            color: #f8fafc;
-            text-decoration: none;
-            padding: 14px 16px;
-            font-size: 0.9rem;
-            font-weight: 600;
-            transition: all 0.2s ease;
-            border-bottom: 3px solid transparent;
+            color: #f8fafc; text-decoration: none; padding: 14px 16px; font-size: 0.9rem;
+            font-weight: 600; transition: all 0.2s ease; border-bottom: 3px solid transparent;
         }
         .nav-inner a:hover, .nav-inner a.active {
-            background: rgba(153, 27, 27, 0.85);
-            color: var(--gold-light);
-            border-bottom-color: var(--gold);
+            background: rgba(153, 27, 27, 0.85); color: var(--gold-light); border-bottom-color: var(--gold);
         }
-        @media (max-width: 820px) {
-            .nav-inner { justify-content: flex-start; }
-        }
+        @media (max-width: 820px) { .nav-inner { justify-content: flex-start; } }
 
-        /* Modern Announcement Ticker */
-        .ticker {
-            background: #fef9c3;
-            border-bottom: 1px solid #eab308;
-            padding: 9px 16px;
-        }
-        .ticker-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            overflow: hidden;
-        }
+        .ticker { background: #fef9c3; border-bottom: 1px solid #eab308; padding: 9px 16px; }
+        .ticker-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 12px; overflow: hidden; }
         .ticker-tag {
-            background: var(--primary);
-            color: var(--white);
-            padding: 3px 10px;
-            font-size: 0.78rem;
-            font-weight: 700;
-            border-radius: 4px;
-            white-space: nowrap;
-            letter-spacing: 0.5px;
+            background: var(--primary); color: var(--white); padding: 3px 10px; font-size: 0.78rem;
+            font-weight: 700; border-radius: 4px; white-space: nowrap; letter-spacing: 0.5px;
         }
         .ticker-track { overflow: hidden; white-space: nowrap; flex: 1; }
         .ticker-text {
-            display: inline-block;
-            padding-left: 100%;
-            animation: scrollTicker 26s linear infinite;
-            font-weight: 600;
-            color: var(--primary-dark);
-            font-size: 0.93rem;
+            display: inline-block; padding-left: 100%; animation: scrollTicker 26s linear infinite;
+            font-weight: 600; color: var(--primary-dark); font-size: 0.93rem;
         }
         .ticker-track:hover .ticker-text { animation-play-state: paused; }
-        @keyframes scrollTicker {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-100%); }
-        }
+        @keyframes scrollTicker { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
 
-        /* Main Container & Cards */
-        .container {
-            max-width: 1200px;
-            margin: 30px auto;
-            padding: 0 18px;
-        }
+        .container { max-width: 1200px; margin: 30px auto; padding: 0 18px; }
         .card-box {
-            background: var(--white);
-            border-radius: var(--radius);
-            padding: 28px;
-            margin-bottom: 28px;
-            box-shadow: var(--shadow);
-            border-top: 4px solid var(--primary);
-            border: 1px solid var(--border);
-            border-top-width: 4px;
-            border-top-color: var(--primary);
+            background: var(--white); border-radius: var(--radius); padding: 28px; margin-bottom: 28px;
+            box-shadow: var(--shadow); border: 1px solid var(--border);
+            border-top-width: 4px; border-top-color: var(--primary);
         }
         .section-title {
-            font-family: 'Merriweather', 'Noto Sans Devanagari', serif;
-            color: var(--primary);
-            font-size: 1.45rem;
-            margin-bottom: 16px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #f1f5f9;
-            display: flex;
-            align-items: center;
-            gap: 10px;
+            font-family: 'Merriweather', 'Noto Sans Devanagari', serif; color: var(--primary);
+            font-size: 1.45rem; margin-bottom: 16px; padding-bottom: 10px;
+            border-bottom: 2px solid #f1f5f9; display: flex; align-items: center; gap: 10px;
         }
-        .section-subtitle {
-            color: var(--muted);
-            font-size: 0.95rem;
-            margin-top: -10px;
-            margin-bottom: 18px;
-        }
+        .section-subtitle { color: var(--muted); font-size: 0.95rem; margin-top: -10px; margin-bottom: 18px; }
 
-        /* Grids */
-        .grid-main {
-            display: grid;
-            grid-template-columns: 1.35fr 1fr;
-            gap: 24px;
-            align-items: start;
-        }
-        .grid-2 {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 22px;
-        }
-        @media (max-width: 900px) {
-            .grid-main, .grid-2 { grid-template-columns: 1fr; }
-        }
+        .grid-main { display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px; align-items: start; }
+        .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+        @media (max-width: 900px) { .grid-main, .grid-2 { grid-template-columns: 1fr; } }
 
-        /* Chips for Disciplines */
-        .chips {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 9px;
-            margin: 14px 0 22px;
-        }
+        .chips { display: flex; flex-wrap: wrap; gap: 9px; margin: 14px 0 22px; }
         .chip {
-            background: #fef2f2;
-            color: var(--primary);
-            border: 1px solid #fecaca;
-            padding: 6px 13px;
-            border-radius: 6px;
-            font-size: 0.87rem;
-            font-weight: 600;
+            background: #fef2f2; color: var(--primary); border: 1px solid #fecaca;
+            padding: 6px 13px; border-radius: 6px; font-size: 0.87rem; font-weight: 600;
         }
 
-        /* Buttons */
         .btn-group { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
         .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: var(--primary);
-            color: var(--white);
-            padding: 11px 22px;
-            border-radius: 7px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.93rem;
-            transition: all 0.2s ease;
-            border: none;
-            cursor: pointer;
+            display: inline-flex; align-items: center; gap: 8px; background: var(--primary);
+            color: var(--white); padding: 11px 22px; border-radius: 7px; text-decoration: none;
+            font-weight: 700; font-size: 0.93rem; transition: all 0.2s ease; border: none; cursor: pointer;
         }
         .btn:hover { background: var(--primary-dark); transform: translateY(-1px); }
         .btn-gold { background: #b45309; color: #fff; }
         .btn-gold:hover { background: #92400e; }
         .btn-blue { background: #1d4ed8; color: #fff; }
         .btn-blue:hover { background: #1e40af; }
-        .btn-outline {
-            background: transparent;
-            color: var(--primary);
-            border: 2px solid var(--primary);
-        }
+        .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
         .btn-outline:hover { background: var(--primary); color: #fff; }
 
-        /* Snapshot Table */
         .info-table { width: 100%; border-collapse: collapse; font-size: 0.91rem; }
-        .info-table th, .info-table td {
-            border-bottom: 1px solid var(--border);
-            padding: 9px 10px;
-            text-align: left;
-            vertical-align: top;
-        }
+        .info-table th, .info-table td { border-bottom: 1px solid var(--border); padding: 9px 10px; text-align: left; vertical-align: top; }
         .info-table th { color: var(--primary); font-weight: 700; width: 42%; background: #f8fafc; }
         .info-table tr:last-child th, .info-table tr:last-child td { border-bottom: none; }
 
-        /* Editorial Board Cards */
-        .lead-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 18px;
-            margin-bottom: 22px;
-        }
+        .lead-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-bottom: 22px; }
         .lead-card {
-            background: #fff1f2;
-            border: 1px solid #fecdd3;
-            border-left: 5px solid var(--primary);
-            padding: 20px;
-            border-radius: 9px;
+            background: #fff1f2; border: 1px solid #fecdd3; border-left: 5px solid var(--primary);
+            padding: 20px; border-radius: 9px;
         }
-        .lead-card.exec {
-            background: var(--gold-bg);
-            border-color: #fde68a;
-            border-left-color: #b45309;
-        }
+        .lead-card.exec { background: var(--gold-bg); border-color: #fde68a; border-left-color: #b45309; }
         .role-badge {
-            display: inline-block;
-            background: var(--primary);
-            color: #fff;
-            font-size: 0.75rem;
-            font-weight: 700;
-            padding: 3px 10px;
-            border-radius: 4px;
-            margin-bottom: 8px;
-            letter-spacing: 0.5px;
+            display: inline-block; background: var(--primary); color: #fff; font-size: 0.75rem;
+            font-weight: 700; padding: 3px 10px; border-radius: 4px; margin-bottom: 8px; letter-spacing: 0.5px;
         }
         .lead-card.exec .role-badge { background: #b45309; }
         .lead-card h4 { font-size: 1.18rem; color: var(--dark); margin-bottom: 4px; }
         .lead-card p { font-size: 0.92rem; color: #334155; }
 
-        .member-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
-            gap: 16px;
-        }
+        .member-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(275px, 1fr)); gap: 16px; }
         .member-card {
-            background: #f8fafc;
-            border: 1px solid var(--border);
-            border-top: 3px solid var(--dark);
-            padding: 18px;
-            border-radius: 8px;
-            transition: transform 0.2s, box-shadow 0.2s;
+            background: #f8fafc; border: 1px solid var(--border); border-top: 3px solid var(--dark);
+            padding: 18px; border-radius: 8px; transition: transform 0.2s, box-shadow 0.2s;
         }
         .member-card:hover { transform: translateY(-2px); box-shadow: 0 6px 15px rgba(0,0,0,0.06); }
         .member-card h5 { color: var(--primary); font-size: 1.04rem; margin-bottom: 5px; }
         .member-card p { font-size: 0.89rem; color: var(--muted); }
 
-        /* Interactive Policy Tabs */
         .tabs-nav {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            border-bottom: 2px solid var(--border);
-            padding-bottom: 12px;
-            margin-bottom: 18px;
+            display: flex; flex-wrap: wrap; gap: 8px; border-bottom: 2px solid var(--border);
+            padding-bottom: 12px; margin-bottom: 18px;
         }
         .tab-btn {
-            background: #f1f5f9;
-            color: var(--slate);
-            border: 1px solid var(--border);
-            padding: 9px 16px;
-            border-radius: 6px;
-            font-weight: 600;
-            font-size: 0.89rem;
-            cursor: pointer;
-            transition: all 0.2s;
+            background: #f1f5f9; color: var(--slate); border: 1px solid var(--border);
+            padding: 9px 16px; border-radius: 6px; font-weight: 600; font-size: 0.89rem;
+            cursor: pointer; transition: all 0.2s;
         }
         .tab-btn:hover { background: #e2e8f0; }
-        .tab-btn.active {
-            background: var(--primary);
-            color: var(--white);
-            border-color: var(--primary);
-        }
+        .tab-btn.active { background: var(--primary); color: var(--white); border-color: var(--primary); }
         .tab-panel { display: none; animation: fadeIn 0.25s ease; }
         .tab-panel.active { display: block; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
@@ -401,111 +202,52 @@
         .policy-list { padding-left: 20px; margin-top: 10px; }
         .policy-list li { margin-bottom: 8px; }
         .license-box {
-            background: #f0fdf4;
-            border: 1px solid #bbf7d0;
-            border-left: 4px solid #16a34a;
-            padding: 14px 16px;
-            border-radius: 6px;
-            margin-top: 14px;
-            font-size: 0.92rem;
+            background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #16a34a;
+            padding: 14px 16px; border-radius: 6px; margin-top: 14px; font-size: 0.92rem;
         }
 
-        /* Process Steps */
-        .steps-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-            gap: 14px;
-            margin-top: 16px;
-        }
-        .step-card {
-            background: #f8fafc;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 16px;
-            text-align: center;
-        }
+        .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 16px; }
+        .step-card { background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; padding: 16px; text-align: center; }
         .step-num {
-            width: 34px;
-            height: 34px;
-            background: var(--primary);
-            color: #fff;
-            border-radius: 50%;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 700;
-            margin-bottom: 8px;
+            width: 34px; height: 34px; background: var(--primary); color: #fff; border-radius: 50%;
+            display: inline-flex; align-items: center; justify-content: center; font-weight: 700; margin-bottom: 8px;
         }
         .step-card h5 { color: var(--dark); margin-bottom: 4px; font-size: 0.98rem; }
         .step-card p { color: var(--muted); font-size: 0.85rem; }
 
-        /* Archive Table */
         .archive-table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
-        .archive-table th, .archive-table td {
-            border: 1px solid var(--border);
-            padding: 12px 14px;
-            text-align: left;
-        }
+        .archive-table th, .archive-table td { border: 1px solid var(--border); padding: 12px 14px; text-align: left; }
         .archive-table th { background: var(--slate); color: var(--white); }
         .status-badge {
-            display: inline-block;
-            background: #dcfce7;
-            color: #166534;
-            font-weight: 700;
-            font-size: 0.8rem;
-            padding: 3px 10px;
-            border-radius: 999px;
+            display: inline-block; background: #dcfce7; color: #166534; font-weight: 700;
+            font-size: 0.8rem; padding: 3px 10px; border-radius: 999px;
         }
 
-        /* Footer */
         footer {
-            background: var(--dark);
-            color: #cbd5e1;
-            padding: 40px 20px 22px;
-            margin-top: 40px;
-            border-top: 5px solid var(--gold);
-            font-size: 0.9rem;
+            background: var(--dark); color: #cbd5e1; padding: 40px 20px 22px; margin-top: 40px;
+            border-top: 5px solid var(--gold); font-size: 0.9rem;
         }
         .footer-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 28px;
-            padding-bottom: 24px;
-            border-bottom: 1px solid #334155;
+            max-width: 1200px; margin: 0 auto; display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px;
+            padding-bottom: 24px; border-bottom: 1px solid #334155;
         }
         .footer-grid h4 { color: var(--gold-light); margin-bottom: 12px; font-size: 1.05rem; }
         .footer-links { list-style: none; }
         .footer-links li { margin-bottom: 7px; }
         .footer-links a { color: #cbd5e1; text-decoration: none; transition: color 0.2s; }
         .footer-links a:hover { color: var(--gold-light); }
-        .footer-bottom {
-            max-width: 1200px;
-            margin: 20px auto 0;
-            text-align: center;
-            color: #94a3b8;
-            font-size: 0.86rem;
-        }
+        .footer-bottom { max-width: 1200px; margin: 20px auto 0; text-align: center; color: #94a3b8; font-size: 0.86rem; }
         .visitor-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: var(--slate);
-            border: 1px solid var(--gold);
-            padding: 7px 18px;
-            border-radius: 999px;
-            color: var(--gold-light);
-            font-weight: 700;
-            font-size: 0.95rem;
-            margin-bottom: 12px;
+            display: inline-flex; align-items: center; gap: 8px; background: var(--slate);
+            border: 1px solid var(--gold); padding: 7px 18px; border-radius: 999px;
+            color: var(--gold-light); font-weight: 700; font-size: 0.95rem; margin-bottom: 12px;
         }
         .visitor-pill span { color: #fff; font-size: 1.05rem; }
     </style>
 </head>
 <body>
 
-    <!-- Top Utility Bar -->
     <div class="topbar">
         <div class="topbar-inner">
             <div class="topbar-badges">
@@ -519,7 +261,6 @@
         </div>
     </div>
 
-    <!-- Header -->
     <header id="home">
         <div class="header-inner">
             <div class="logo-wrap">
@@ -538,7 +279,6 @@
         </div>
     </header>
 
-    <!-- Sticky Navigation -->
     <nav>
         <div class="nav-inner">
             <a href="#home">Home</a>
@@ -552,7 +292,6 @@
         </div>
     </nav>
 
-    <!-- Announcement Ticker -->
     <div class="ticker">
         <div class="ticker-inner">
             <span class="ticker-tag">CALL FOR PAPERS</span>
@@ -562,10 +301,8 @@
         </div>
     </div>
 
-    <!-- Main Content -->
     <div class="container">
 
-        <!-- Aim & Scope + Important Details -->
         <div class="grid-main" id="about">
             <div class="card-box">
                 <h3 class="section-title">Welcome to Bihar Shodh Path (बिहार शोध पथ)</h3>
@@ -606,7 +343,6 @@
             </div>
         </div>
 
-        <!-- Editorial Board -->
         <div class="card-box" id="editorial">
             <h3 class="section-title">Editorial Board (संपादकीय मंडल)</h3>
             <p class="section-subtitle">Qualified academicians and senior professors overseeing the peer-review process and editorial integrity of Bihar Shodh Path.</p>
@@ -657,7 +393,6 @@
             </div>
         </div>
 
-        <!-- Policies & Legal Compliance (Interactive Tabs) -->
         <div class="card-box" id="policies">
             <h3 class="section-title">Journal Policies, Ethics &amp; Legal Compliance (नीतियाँ एवं कानूनी प्रणाली)</h3>
             <p class="section-subtitle">Bihar Shodh Path adheres strictly to international publication ethics (COPE), open-access standards, and transparent peer-review policies.</p>
@@ -739,7 +474,6 @@
             </div>
         </div>
 
-        <!-- Author Guidelines & Paper Submission -->
         <div class="grid-2">
             <div class="card-box" id="guidelines">
                 <h3 class="section-title">Author Guidelines (लेखक निर्देश)</h3>
@@ -753,22 +487,31 @@
             </div>
 
             <div class="card-box" id="submit">
-                <h3 class="section-title">Submit Research Paper (पेपर जमा करें)</h3>
+                <h3 class="section-title">Submit Paper &amp; Downloads (पेपर जमा करें)</h3>
                 <p>आप अपना शोध पत्र (MS Word फॉर्मेट में) नीचे दिए गए किसी भी माध्यम से जमा कर सकते हैं:</p>
+
                 <div style="background:#f8fafc;border:1px solid var(--border);border-radius:8px;padding:16px;margin:14px 0;">
                     <p style="margin-bottom:8px;"><strong>1. आधिकारिक ईमेल द्वारा:</strong></p>
                     <a href="mailto:editor@biharshodhpath.in?subject=Research%20Paper%20Submission%20-%20Bihar%20Shodh%20Path" class="btn">📧 Send via Email</a>
                     <p style="font-size:0.86rem;color:var(--muted);margin-top:6px;">Email: editor@biharshodhpath.in</p>
                 </div>
-                <div style="background:#f8fafc;border:1px solid var(--border);border-radius:8px;padding:16px;">
+
+                <div style="background:#f8fafc;border:1px solid var(--border);border-radius:8px;padding:16px;margin-bottom:14px;">
                     <p style="margin-bottom:8px;"><strong>2. ऑनलाइन Google Form द्वारा:</strong></p>
-                    <a href="https://google.com" target="_blank" rel="noopener noreferrer" class="btn btn-blue">📄 Upload Paper via Google Form</a>
-                    <p style="font-size:0.86rem;color:var(--muted);margin-top:6px;">(सबमिशन से पहले अपना असली Google Form लिंक यहाँ अपडेट करें)</p>
+                    <!-- नीचे YOUR_GOOGLE_FORM_LINK की जगह अपना असली Google Form लिंक पेस्ट करें -->
+                    <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" rel="noopener noreferrer" class="btn btn-blue">📄 Upload Paper via Google Form</a>
+                </div>
+
+                <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:16px;">
+                    <p style="margin-bottom:8px;"><strong>3. आवश्यक फॉर्म्स डाउनलोड करें (Downloads):</strong></p>
+                    <div class="btn-group">
+                        <a href="copyright-form.pdf" download class="btn btn-gold">⬇ Copyright Form</a>
+                        <a href="peer-review-form.pdf" download class="btn btn-outline">⬇ Reviewer Form</a>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <!-- Archives -->
         <div class="card-box" id="archives">
             <h3 class="section-title">Archives &amp; Current Issue (प्रकाशित अंक)</h3>
             <table class="archive-table">
@@ -793,7 +536,6 @@
 
     </div>
 
-    <!-- Footer -->
     <footer id="contact">
         <div class="footer-grid">
             <div>
@@ -832,9 +574,7 @@
         </div>
     </footer>
 
-    <!-- Interactive Scripts (Tabs + Fixed Visitor Counter) -->
     <script>
-        // Policy Tabs Switcher
         function openTab(evt, tabId) {
             const panels = document.querySelectorAll('.tab-panel');
             const buttons = document.querySelectorAll('.tab-btn');
@@ -844,7 +584,6 @@
             evt.currentTarget.classList.add('active');
         }
 
-        // Fixed Live Visitor Counter with Fallback
         (function() {
             const countEl = document.getElementById('visitor-count');
             const apiUrl = 'https://api.counterapi.dev/v1/biharshodhpath/visits/up';
