@@ -1,38 +1,155 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bihar Shodh Path (बिहार शोध पथ)</title>
-<style>
-body{font-family:sans-serif;margin:0;background:#f1f5f9;color:#1e293b;line-height:1.5}
-.top{background:#0f172a;color:#fff;padding:6px 15px;font-size:.85em;text-align:center}
-header{background:#881337;color:#fff;padding:25px 15px;text-align:center;border-bottom:4px solid #fbbf24}
-nav{background:#1e293b;padding:10px;text-align:center;position:sticky;top:0}
-nav a{color:#fff;text-decoration:none;margin:0 10px;font-weight:bold;font-size:.9em}
-.wrap{max-width:1000px;margin:20px auto;padding:0 12px}
-.card{background:#fff;padding:20px;margin-bottom:20px;border-radius:6px;border-top:4px solid #881337;box-shadow:0 2px 5px rgba(0,0,0,.06)}
-h3{color:#881337;margin-top:0;border-bottom:1px solid #e2e8f0;padding-bottom:6px}
-.role{background:#fff1f2;border-left:4px solid #881337;padding:12px;margin-bottom:12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
-.mem{background:#f8fafc;border:1px solid #cbd5e1;padding:12px;border-radius:4px;font-size:.9em}
-.btn{display:inline-block;background:#881337;color:#fff;padding:10px 18px;text-decoration:none;border-radius:4px;font-weight:bold;margin-top:8px}
-footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:20px;font-size:.85em}
-</style>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Bihar Shodh Path (बिहार शोध पथ) - Peer-Reviewed Social Science Journal</title>
+ <style>
+ * { box-sizing: border-box; }
+ body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f1f5f9; color: #1e293b; line-height: 1.6; }
+ 
+ /* Top Bar */
+ .top-bar { background-color: #0f172a; color: #f8fafc; padding: 8px 20px; font-size: 0.9em; display: flex; justify-content: space-between; flex-wrap: wrap; }
+ .top-bar a { color: #fbbf24; text-decoration: none; font-weight: 600; }
+ 
+ /* Header */
+ header { background: linear-gradient(135deg, #7f1d1d, #991b1b); color: white; padding: 30px 20px; text-align: center; border-bottom: 4px solid #fbbf24; }
+ header h1 { margin: 0; font-size: 2.3em; letter-spacing: 1px; text-transform: uppercase; }
+ header h2 { margin: 5px 0; font-size: 1.4em; font-weight: 500; color: #fef08a; }
+ header p { margin: 6px 0 0; font-size: 1em; opacity: 0.95; }
+
+ /* Navigation Menu */
+ nav { background-color: #1e293b; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+ .nav-links { display: flex; flex-wrap: wrap; justify-content: center; list-style: none; margin: 0; padding: 0; }
+ .nav-links li a { display: block; color: white; text-decoration: none; padding: 12px 15px; font-size: 0.92em; font-weight: 600; transition: 0.3s; }
+ .nav-links li a:hover { background-color: #991b1b; color: #fef08a; }
+
+ /* News Ticker */
+ .ticker-wrap { background: #fef3c7; border-bottom: 1px solid #f59e0b; padding: 8px 15px; display: flex; align-items: center; }
+ .ticker-badge { background: #991b1b; color: white; padding: 3px 10px; font-size: 0.85em; font-weight: bold; border-radius: 3px; margin-right: 12px; white-space: nowrap; }
+ marquee { font-weight: 600; color: #7f1d1d; font-size: 0.95em; }
+
+ /* Main Container */
+ .container { max-width: 1100px; margin: 25px auto; padding: 0 15px; }
+ .box { background: white; padding: 25px; margin-bottom: 25px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); border-top: 4px solid #991b1b; }
+ .section-title { color: #7f1d1d; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-top: 0; font-size: 1.45em; }
+
+ /* Two Column Layout */
+ .two-col { display: grid; grid-template-columns: 1.3fr 1fr; gap: 25px; }
+ @media (max-width: 768px) { .two-col { grid-template-columns: 1fr; } }
+
+ /* Tables */
+ .details-table, .archive-table { width: 100%; border-collapse: collapse; font-size: 0.92em; margin-top: 10px; }
+ .details-table th, .details-table td, .archive-table th, .archive-table td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+ .details-table th, .archive-table th { background-color: #f8fafc; color: #7f1d1d; }
+ .details-table th { width: 42%; }
+
+ /* Core Members / Editorial Board Grid */
+ .chief-box { background: #fff1f2; border: 2px solid #991b1b; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+ .badge { display: inline-block; background: #991b1b; color: white; padding: 3px 10px; font-size: 0.8em; border-radius: 4px; font-weight: bold; }
+ .members-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+ .member-card { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #991b1b; padding: 15px; border-radius: 6px; }
+ .member-card h4 { margin: 0 0 5px 0; color: #7f1d1d; font-size: 1.1em; }
+ .member-card p { margin: 0; font-size: 0.9em; color: #334155; }
+
+ /* Submission Form Styling */
+ .form-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 20px; border-radius: 8px; margin-top: 15px; }
+ .form-group { margin-bottom: 14px; }
+ .form-group label { display: block; font-weight: 600; margin-bottom: 5px; color: #1e293b; font-size: 0.92em; }
+ .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 10px; border: 1px solid #94a3b8; border-radius: 5px; font-size: 0.95em; font-family: inherit; }
+
+ /* Buttons */
+ .btn { display: inline-block; background: #991b1b; color: white; padding: 11px 22px; text-decoration: none; border-radius: 5px; font-weight: bold; border: none; cursor: pointer; font-size: 0.95em; transition: 0.3s; }
+ .btn:hover { background: #7f1d1d; }
+ .btn-google { background: #1d4ed8; }
+ .btn-google:hover { background: #1e40af; }
+
+ /* Footer */
+ footer { background-color: #0f172a; color: #cbd5e1; padding: 35px 20px 20px; margin-top: 40px; font-size: 0.92em; }
+ .footer-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; border-bottom: 1px solid #334155; padding-bottom: 20px; }
+ .footer-grid h4 { color: #fbbf24; margin-top: 0; }
+ .footer-links { list-style: none; padding: 0; margin: 0; }
+ .footer-links li { margin-bottom: 6px; }
+ .footer-links a { color: #cbd5e1; text-decoration: none; }
+ .footer-links a:hover { color: #fbbf24; }
+ .copyright { text-align: center; padding-top: 15px; font-size: 0.88em; color: #94a3b8; }
+ </style>
 </head>
 <body>
-<div class="top">📧 editor@biharshodhpath.in | 📞 +91-9122762929</div>
+
+<!-- Top Bar -->
+<div class="top-bar">
+ <div>📧 Official Email: <a href="mailto:editor@biharshodhpath.in">editor@biharshodhpath.in</a></div>
+ <div>📞 Helpline / WhatsApp: <a href="tel:+919122762929">+91-9122762929</a></div>
+</div>
+
+<!-- Header -->
 <header id="home">
-<img src="logo.png" alt="Logo" style="width:105px;height:105px;border-radius:50%;border:3px solid #fbbf24;background:#fff;padding:3px">
-<h1 style="margin:8px 0 2px">BIHAR SHODH PATH (बिहार शोध पथ)</h1>
-<p style="margin:0;color:#fef08a">छमाही पीयर-रिव्यूड सामाजिक विज्ञान शोध पत्रिका | भाषा: हिंदी एवं अंग्रेजी | ISSN: Applied</p>
+ <img src="logo.png" alt="Bihar Shodh Path Logo" style="width: 110px; height: 110px; border-radius: 50%; border: 3px solid #fbbf24; background: white; padding: 4px; margin-bottom: 10px;">
+ <h1>BIHAR SHODH PATH</h1>
+ <h2>बिहार शोध पथ</h2>
+ <p>A Half-Yearly Peer-Reviewed & Refereed Research Journal of Social Sciences</p>
+ <p style="font-size: 0.9em; color: #fde047;">ISSN: Applied | Language: Hindi & English | Open Access Journal</p>
 </header>
-<nav><a href="#aim">उद्देश्य</a><a href="#board">संपादकीय मंडल</a><a href="#rules">निर्देश</a><a href="#submit">पेपर भेजें</a></nav>
-<div class="wrap">
-<div class="card" id="aim"><h3>पत्रिका परिचय एवं कार्यक्षेत्र</h3>
-<p><strong>बिहार शोध पथ (ESTD 2027)</strong> केवल <strong>सामाजिक विज्ञान</strong> (राजनीति विज्ञान, समाजशास्त्र, इतिहास, अर्थशास्त्र, भूगोल, लोक प्रशासन एवं मनोविज्ञान) के मौलिक शोध पत्र हिंदी एवं अंग्रेजी में प्रकाशित करती है। प्रकाशन अवधि: छमाही (जनवरी-जून एवं जुलाई-दिसंबर)।</p></div>
-<div class="card" id="board"><h3>संपादकीय मंडल (Editorial Board)</h3>
-<div class="role"><strong>प्रधान संपादक: Dr. Saddam Hussain (डॉ. सद्दाम हुसैन)</strong><br>राजनीति विज्ञान विभाग, राजकीय डिग्री महाविद्यालय, मकेर (सारण), बिहार | मो.: +91-9122762929</div>
-<div class="role" style="background:#fefce8;border-color:#ca8a04"><strong>कार्यकारी सहायक (Executive Assistant): Mr. Rupesh Kumar (मि. रूपेश कुमार)</strong><br>शोधार्थी (Research Scholar), पाटलिपुत्र विश्वविद्यालय (PPU), पटना | मो.: +91-9693222146</div>
+
+<!-- Navigation -->
+<nav>
+ <ul class="nav-links">
+ <li><a href="#home">Home</a></li>
+ <li><a href="#aim">Aim & Scope</a></li>
+ <li><a href="#editorial">Editorial Board</a></li>
+ <li><a href="#reviewer">Reviewer Board</a></li>
+ <li><a href="#guidelines">Author Guidelines</a></li>
+ <li><a href="#copyright">Copyright Form</a></li>
+ <li><a href="#archives">Archives</a></li>
+ <li><a href="#submit">Submit Paper</a></li>
+ <li><a href="#contact">Contact Us</a></li>
+ </ul>
+</nav>
+
+<!-- New Updates Ticker -->
+<div class="ticker-wrap">
+ <span class="ticker-badge">NEW UPDATES</span>
+ <marquee behavior="scroll" direction="left">
+ 📢 Call for Papers: बिहार शोध पथ (Vol. 1, Issue 1: जनवरी - जून 2027) के आगामी छमाही अंक हेतु सामाजिक विज्ञान (हिंदी एवं अंग्रेजी) के मौलिक शोध पत्र आमंत्रित हैं। अपना शोध पत्र editor@biharshodhpath.in पर भेजें।
+ </marquee>
+</div>
+
+<div class="container">
+
+ <!-- About & Important Journal Details -->
+ <div class="two-col">
+ <div class="box" id="aim">
+ <h3 class="section-title">Welcome to Bihar Shodh Path (बिहार शोध पथ)</h3>
+ <p><strong>Bihar Shodh Path (बिहार शोध पथ)</strong> is a half-yearly, peer-reviewed, refereed, open-access academic journal dedicated exclusively to the field of <strong>Social Sciences</strong>. Published in both <strong>Hindi and English</strong>, the journal provides a credible platform for professors, researchers, and scholars across Bihar and India to publish original research papers, review articles, and empirical studies.</p>
+ <h4 style="color: #7f1d1d; margin-bottom: 5px;">Aim & Scope (उद्देश्य एवं कार्यक्षेत्र):</h4>
+ <p>यह पत्रिका केवल <strong>सामाजिक विज्ञान (Social Sciences)</strong> के विषयों—जैसे राजनीति विज्ञान (Political Science), समाजशास्त्र (Sociology), इतिहास (History), अर्थशास्त्र (Economics), भूगोल (Geography), लोक प्रशासन (Public Administration) एवं मनोविज्ञान (Psychology)—में उच्च-गुणवत्ता वाले शोध और बौद्धिक विमर्श को बढ़ावा देती है।</p>
+ <a href="#submit" class="btn">Submit Research Paper Now</a>
+ </div>
+
+ <div class="box">
+ <h3 class="section-title">Important Journal Details</h3>
+ <table class="details-table">
+ <tr><th>Journal Title</th><td><strong>Bihar Shodh Path (बिहार शोध पथ)</strong></td></tr>
+ <tr><th>Short Name</th><td>BSP</td></tr>
+ <tr><th>ESTD</th><td>2027</td></tr>
+ <tr><th>ISSN</th><td>Applied (आवेदित)</td></tr>
+ <tr><th>Subject Category</th><td>Social Sciences (सामाजिक विज्ञान)</td></tr>
+ <tr><th>Journal Type</th><td>Peer-Reviewed, Refereed, Open Access</td></tr>
+ <tr><th>Issue Frequency</th><td>Half-Yearly (छमाही: Jan-June & July-Dec)</td></tr>
+ <tr><th>Language</th><td>Hindi & English (हिंदी एवं अंग्रेजी)</td></tr>
+ <tr><th>Publication Format</th><td>Online (https://biharshodhpath.in)</td></tr>
+ <tr><th>Editor-in-Chief</th><td>Dr. Saddam Hussain</td></tr>
+ <tr><th>Publisher</th><td>Bihar Shodh Path, Saran (Bihar)</td></tr>
+ <tr><th>Official Email</th><td>editor@biharshodhpath.in</td></tr>
+ </table>
+ </div>
+ </div>
+
+ <!-- Editorial Board -->
+ <div class="box" id="editorial">
+ <h3 class="section-title">Editorial Board (संपादकीय मंडल)</h3>
+ <div class="role" style="background:#fefce8;border-color:#ca8a04"><strong>कार्यकारी सहायक (Executive Assistant): Mr. Rupesh Kumar (मि. रूपेश कुमार)</strong><br>शोधार्थी (Research Scholar), पाटलिपुत्र विश्वविद्यालय (PPU), पटना | मो.: +91-9693222146</div>
 <div class="grid">
 <div class="mem"><strong>प्रो. मो. आलमगीर</strong><br>कुलपति, MMHAPU, पटना</div>
 <div class="mem"><strong>प्रो. जितेंद्र नारायण</strong><br>उपाध्यक्ष, IIPA बिहार शाखा</div>
@@ -41,12 +158,7 @@ footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:20px;font-size
 <div class="mem"><strong>प्रो. जय कुमार झा</strong><br>राजनीति विज्ञान, LNMU, दरभंगा</div>
 <div class="mem"><strong>प्रो. मुश्ताक अहमद</strong><br>उर्दू विभाग, LNMU, दरभंगा</div>
 </div></div>
-<div class="card" id="rules"><h3>लेखक निर्देश एवं प्रकाशन नीति</h3>
-<p>• लेख मौलिक (Plagiarism 10% से कम) और सामाजिक विज्ञान से संबंधित हो।<br>• हिंदी हेतु <em>Mangal (14pt)</em> व अंग्रेजी हेतु <em>Times New Roman (12pt)</em> में 150-200 शब्दों के सारांश व संदर्भ सूची सहित भेजें।<br>• अंक (Archives): Vol. 1, Issue 1 (जनवरी - जून 2027) हेतु पेपर आमंत्रित हैं।</p></div>
-<div class="card" id="submit"><h3>ऑनलाइन शोध पत्र जमा करें</h3>
-<p>अपना शोध पत्र (MS Word) सीधे <a href="mailto:editor@biharshodhpath.in">editor@biharshodhpath.in</a> पर ईमेल करें या नीचे दिए फॉर्म से अपलोड करें:</p>
-<a href="https://google.com" target="_blank" class="btn">Google Form से पेपर जमा करें</a></div>
-</div>
-<footer>&copy; 2027 Bihar Shodh Path (बिहार शोध पथ) | www.biharshodhpath.in | प्रकाशक: डॉ. सद्दाम हुसैन, सारण (बिहार)</footer>
-</body>
-</html>
+ <div class="chief-box">
+ <span class="badge">EDITOR-IN-CHIEF (प्रधान संपादक)</span>
+ <h3 style="margin: 5px 0 2px; color: #7f1d1d;">Dr. Saddam Hussain (डॉ. सद्दाम हुसैन)</h3>
+ <p style="margin: 0;"><strong>Department of Political Science</strong>, Government Degree College, Maker (Saran), Bihar<br>
