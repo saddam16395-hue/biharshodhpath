@@ -97,7 +97,7 @@
         }
         .nav-inner::-webkit-scrollbar { display: none; }
         .nav-inner a {
-            color: #f8fafc; text-decoration: none; padding: 14px 16px; font-size: 0.9rem;
+            color: #f8fafc; text-decoration: none; padding: 14px 15px; font-size: 0.88rem;
             font-weight: 600; transition: all 0.2s ease; border-bottom: 3px solid transparent;
         }
         .nav-inner a:hover, .nav-inner a.active {
@@ -161,7 +161,7 @@
         .info-table th { color: var(--primary); font-weight: 700; width: 42%; background: #f8fafc; }
         .info-table tr:last-child th, .info-table tr:last-child td { border-bottom: none; }
 
-        .lead-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-bottom: 22px; }
+        .lead-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-bottom: 24px; }
         .lead-card {
             background: #fff1f2; border: 1px solid #fecdd3; border-left: 5px solid var(--primary);
             padding: 20px; border-radius: 9px;
@@ -175,13 +175,30 @@
         .lead-card h4 { font-size: 1.18rem; color: var(--dark); margin-bottom: 4px; }
         .lead-card p { font-size: 0.92rem; color: #334155; }
 
-        .member-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(275px, 1fr)); gap: 16px; }
+        .board-subheading {
+            font-family: 'Merriweather', 'Noto Sans Devanagari', serif;
+            font-size: 1.16rem;
+            color: var(--dark);
+            margin: 26px 0 12px;
+            padding: 7px 14px;
+            background: #f8fafc;
+            border-left: 4px solid var(--gold);
+            border-radius: 4px;
+        }
+        .board-subheading.editorial { border-left-color: var(--primary); background: #fef2f2; color: var(--primary-dark); }
+        .board-subheading.reviewer { border-left-color: #1d4ed8; background: #eff6ff; color: #1e3a8a; }
+
+        .member-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
         .member-card {
             background: #f8fafc; border: 1px solid var(--border); border-top: 3px solid var(--dark);
             padding: 18px; border-radius: 8px; transition: transform 0.2s, box-shadow 0.2s;
         }
+        .member-card.advisory { border-top-color: #b45309; background: #fffdf5; }
+        .member-card.editorial { border-top-color: var(--primary); background: #fffafa; }
+        .member-card.reviewer { border-top-color: #1d4ed8; background: #f8fbff; }
         .member-card:hover { transform: translateY(-2px); box-shadow: 0 6px 15px rgba(0,0,0,0.06); }
-        .member-card h5 { color: var(--primary); font-size: 1.04rem; margin-bottom: 5px; }
+        .member-card h5 { color: var(--primary); font-size: 1.03rem; margin-bottom: 5px; }
+        .member-card.reviewer h5 { color: #1e3a8a; }
         .member-card p { font-size: 0.89rem; color: var(--muted); }
 
         .tabs-nav {
@@ -284,6 +301,8 @@
             <a href="#home">Home</a>
             <a href="#about">Aim &amp; Scope</a>
             <a href="#editorial">Editorial Board</a>
+            <a href="#advisory">Advisory Board</a>
+            <a href="#reviewers">Review Board</a>
             <a href="#policies">Policies &amp; Ethics</a>
             <a href="#guidelines">Author Guidelines</a>
             <a href="#archives">Archives</a>
@@ -343,10 +362,12 @@
             </div>
         </div>
 
+        <!-- Leadership + Advisory + Editorial + Review Boards -->
         <div class="card-box" id="editorial">
-            <h3 class="section-title">Editorial Board (संपादकीय मंडल)</h3>
-            <p class="section-subtitle">Qualified academicians and senior professors overseeing the peer-review process and editorial integrity of Bihar Shodh Path.</p>
+            <h3 class="section-title">Journal Boards (सलाहकार, संपादकीय एवं समीक्षा मंडल)</h3>
+            <p class="section-subtitle">Distinguished academicians, professors, and scholars guiding the quality, ethics, and double-blind peer-review process of Bihar Shodh Path.</p>
 
+            <!-- Editor-in-Chief & Executive Assistant -->
             <div class="lead-grid">
                 <div class="lead-card">
                     <span class="role-badge">EDITOR-IN-CHIEF (प्रधान संपादक)</span>
@@ -365,30 +386,94 @@
                 </div>
             </div>
 
+            <!-- Advisory Board -->
+            <h4 class="board-subheading" id="advisory">Advisory Board (सलाहकार मंडल)</h4>
             <div class="member-grid">
-                <div class="member-card">
+                <div class="member-card advisory">
                     <h5>Prof. Md. Aalamgeer (प्रो. मो. आलमगीर)</h5>
                     <p>Hon'ble Vice-Chancellor, Maulana Mazharul Haque Arabic &amp; Persian University (MMHAPU), Patna, Bihar</p>
                 </div>
-                <div class="member-card">
+                <div class="member-card advisory">
                     <h5>Prof. Jitendra Narayan (प्रो. जितेंद्र नारायण)</h5>
                     <p>Vice-Chairman, Indian Institute of Public Administration (IIPA), Bihar Regional Branch</p>
                 </div>
-                <div class="member-card">
-                    <h5>Prof. Kedar Prasad Gupta (प्रो. केदार प्रसाद गुप्ता)</h5>
-                    <p>Department of Political Science, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
-                </div>
-                <div class="member-card">
-                    <h5>Prof. Muneshwar Yadav (प्रो. मुनेश्वर यादव)</h5>
-                    <p>Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
-                </div>
-                <div class="member-card">
+                <div class="member-card advisory">
                     <h5>Prof. Jay Kumar Jha (प्रो. जय कुमार झा)</h5>
                     <p>Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
                 </div>
-                <div class="member-card">
+                <div class="member-card advisory">
                     <h5>Prof. Mustaque Ahmad (प्रो. मुश्ताक अहमद)</h5>
                     <p>Department of Urdu, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card advisory">
+                    <h5>Dr. Ghanshyam Roy (डॉ. घनश्याम राय)</h5>
+                    <p>Associate Professor, Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+            </div>
+
+            <!-- Editorial Board -->
+            <h4 class="board-subheading editorial">Editorial Board (संपादकीय मंडल)</h4>
+            <div class="member-grid">
+                <div class="member-card editorial">
+                    <h5>Prof. Muneshwar Yadav (प्रो. मुनेश्वर यादव)</h5>
+                    <p>Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card editorial">
+                    <h5>Prof. Kedar Prasad Gupta (प्रो. केदार प्रसाद गुप्ता)</h5>
+                    <p>Department of Political Science, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+                <div class="member-card editorial">
+                    <h5>Dr. Prachi Kumari (डॉ. प्राची कुमारी)</h5>
+                    <p>Department of Political Science, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+                <div class="member-card editorial">
+                    <h5>Dr. Nitu Kumari (डॉ. नीतू कुमारी)</h5>
+                    <p>Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card editorial">
+                    <h5>Dr. Anamika Shilpi (डॉ. अनामिका शिल्पी)</h5>
+                    <p>Assistant Professor, Department of Hindi, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+            </div>
+
+            <!-- Review Board / Peer Reviewers -->
+            <h4 class="board-subheading reviewer" id="reviewers">Review Board / Peer Reviewers (समीक्षा मंडल)</h4>
+            <div class="member-grid">
+                <div class="member-card reviewer">
+                    <h5>Dr. Raghuveer Kumar Ranjan (डॉ. रघुवीर कुमार रंजन)</h5>
+                    <p>Assistant Professor, Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Md. Jamshaid Alam (डॉ. मो. जमशेद आलम)</h5>
+                    <p>HOD, Department of Political Science, Millat College, Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Ashish Bariyar (डॉ. आशीष बरियार)</h5>
+                    <p>Assistant Professor, C. M. College, Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Husn Ara (डॉ. हुस्न आरा)</h5>
+                    <p>HOD, Department of Political Science, L. K. V. D. College, Tajpur, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Masrur Alam (डॉ. मसरूर आलम)</h5>
+                    <p>Assistant Professor, Department of Economics, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Mahfooz Alam (डॉ. महफूज़ आलम)</h5>
+                    <p>Assistant Professor, Department of Political Science, Tilka Manjhi Bhagalpur University (TMBU), Bhagalpur, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Diksha Thakur (डॉ. दीक्षा ठाकुर)</h5>
+                    <p>Assistant Professor, Department of Hindi, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Muzahid Ansari (डॉ. मुजाहिद अंसारी)</h5>
+                    <p>Assistant Professor, Department of Sociology, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Sayan Das (डॉ. सायान दास)</h5>
+                    <p>Assistant Professor, Department of English, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
                 </div>
             </div>
         </div>
@@ -498,7 +583,6 @@
 
                 <div style="background:#f8fafc;border:1px solid var(--border);border-radius:8px;padding:16px;margin-bottom:14px;">
                     <p style="margin-bottom:8px;"><strong>2. ऑनलाइन Google Form द्वारा:</strong></p>
-                    <!-- नीचे YOUR_GOOGLE_FORM_LINK की जगह अपना असली Google Form लिंक पेस्ट करें -->
                     <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" rel="noopener noreferrer" class="btn btn-blue">📄 Upload Paper via Google Form</a>
                 </div>
 
@@ -551,10 +635,11 @@
                 <ul class="footer-links">
                     <li><a href="#about">Aim &amp; Scope</a></li>
                     <li><a href="#editorial">Editorial Board</a></li>
+                    <li><a href="#advisory">Advisory Board</a></li>
+                    <li><a href="#reviewers">Review Board</a></li>
                     <li><a href="#policies">Ethics, Plagiarism &amp; Copyright</a></li>
                     <li><a href="#guidelines">Author Guidelines</a></li>
                     <li><a href="#archives">Archives &amp; Current Issue</a></li>
-                    <li><a href="#submit">Submit Research Paper</a></li>
                 </ul>
             </div>
             <div>
