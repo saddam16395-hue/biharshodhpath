@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bihar Shodh Path (बिहार शोध पथ) is a half-yearly, double-blind peer-reviewed, refereed & open-access Social Sciences research journal edited by Dr. Saddam Hussain (GDC Maker, Saran, Bihar).">
+    <meta name="keywords" content="Bihar Shodh Path, बिहार शोध पथ, biharshodhpath, Bihar Shodh Patra, BSP Journal, Social Science Research Journal Bihar, Dr. Saddam Hussain, Peer-Reviewed Journal Hindi English">
+    <meta name="author" content="Dr. Saddam Hussain">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://biharshodhpath.in/">
+    <!-- Open Graph / Social Sharing Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://biharshodhpath.in/">
+    <meta property="og:site_name" content="Bihar Shodh Path (बिहार शोध पथ)">
+    <meta property="og:title" content="Bihar Shodh Path (बिहार शोध पथ) | Social Science Research Journal">
+    <meta property="og:description" content="Half-Yearly, Double-Blind Peer-Reviewed, Open-Access Research Journal of Social Sciences (Hindi & English).">
+    <meta property="og:image" content="https://biharshodhpath.in/cover-vol1-issue1.png">
+    <title>Bihar Shodh Path (बिहार शोध पथ) | Peer-Reviewed Social Science Research Journal</title>
+    <!-- Google Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Periodical",
+      "name": "Bihar Shodh Path",
+      "alternateName": ["बिहार शोध पथ", "BSP", "Bihar Shodh Path Journal", "biharshodhpath"],
+      "url": "https://biharshodhpath.in/",
+      "description": "A Half-Yearly, Double-Blind Peer-Reviewed, Refereed & Open-Access Research Journal of Social Sciences in Hindi and English.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Bihar Shodh Path",
+        "url": "https://biharshodhpath.in/",
+        "logo": "https://biharshodhpath.in/image_d5ab2460.png"
+      },
+      "editor": {
+        "@type": "Person",
+        "name": "Dr. Saddam Hussain",
+        "jobTitle": "Editor-in-Chief"
+      },
+      "inLanguage": ["hi", "en"]
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6b1111;
+            --primary-dark: #450a0a;
+            --primary-light: #991b1b;
+            --gold: #d4af37;
+            --gold-light: #fde047;
+            --gold-bg: #fffbeb;
+            --dark: #0f172a;
+            --slate: #1e293b;
+            --muted: #475569;
+            --bg: #f1f5f9;
+            --white: #ffffff;
+            --border: #e2e8f0;
+            --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+            --radius: 12px;
+        }
+
+        * { box-sizing: border-box; scroll-behavior: smooth; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+            background-color: var(--bg);
+            color: var(--slate);
+            line-height: 1.7;
+            font-size: 15.5px;
+        }
+
+        .topbar {
+            background: var(--dark);
+            color: #e2e8f0;
+            padding: 8px 20px;
+            font-size: 0.85rem;
+            border-bottom: 1px solid #334155;
+        }
+        .topbar-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .topbar a { color: var(--gold-light); text-decoration: none; font-weight: 600; transition: opacity 0.2s; }
+        .topbar a:hover { opacity: 0.85; text-decoration: underline; }
+        .topbar-badges { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+
+        header {
+            background: radial-gradient(circle at top right, #881337 0%, var(--primary) 45%, var(--primary-dark) 100%);
+            color: var(--white);
+            padding: 45px 20px 40px;
+            text-align: center;
+            border-bottom: 5px solid var(--gold);
+            position: relative;
+        }
+        .header-inner { max-width: 1050px; margin: 0 auto; }
+        .logo-wrap {
+            width: 120px; height: 120px; margin: 0 auto 16px; border-radius: 50%;
+            background: var(--white); padding: 5px; border: 3px solid var(--gold);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            display: flex; align-items: center; justify-content: center; overflow: hidden;
+        }
+        .logo-wrap img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+        .logo-fallback { font-family: 'Merriweather', serif; font-weight: 900; font-size: 2rem; color: var(--primary); letter-spacing: 1px; }
+        header h1 {
+            font-family: 'Merriweather', serif; font-size: clamp(1.9rem, 4vw, 2.85rem);
+            letter-spacing: 1.5px; margin-bottom: 6px; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+        }
+        header h2 {
+            font-family: 'Noto Sans Devanagari', sans-serif; font-size: clamp(1.3rem, 2.8vw, 1.85rem);
+            color: var(--gold-light); font-weight: 700; margin-bottom: 12px;
+        }
+        header .tagline { max-width: 780px; margin: 0 auto 20px; color: #f1f5f9; font-size: 1.02rem; opacity: 0.95; }
+        .header-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+        .pill {
+            background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(212, 175, 55, 0.8);
+            color: #fef3c7; padding: 6px 15px; border-radius: 999px; font-size: 0.85rem;
+            font-weight: 600; backdrop-filter: blur(4px);
+        }
+
+        nav { background: var(--slate); position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18); }
+        .nav-inner {
+            max-width: 1200px; margin: 0 auto; display: flex; justify-content: center;
+            align-items: center; overflow-x: auto; white-space: nowrap; scrollbar-width: none;
+        }
+        .nav-inner::-webkit-scrollbar { display: none; }
+        .nav-inner a {
+            color: #f8fafc; text-decoration: none; padding: 14px 15px; font-size: 0.88rem;
+            font-weight: 600; transition: all 0.2s ease; border-bottom: 3px solid transparent;
+        }
+        .nav-inner a:hover, .nav-inner a.active {
+            background: rgba(153, 27, 27, 0.85); color: var(--gold-light); border-bottom-color: var(--gold);
+        }
+        @media (max-width: 820px) { .nav-inner { justify-content: flex-start; } }
+
+        .ticker { background: #fef9c3; border-bottom: 1px solid #eab308; padding: 9px 16px; }
+        .ticker-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 12px; overflow: hidden; }
+        .ticker-tag {
+            background: var(--primary); color: var(--white); padding: 3px 10px; font-size: 0.78rem;
+            font-weight: 700; border-radius: 4px; white-space: nowrap; letter-spacing: 0.5px;
+        }
+        .ticker-track { overflow: hidden; white-space: nowrap; flex: 1; }
+        .ticker-text {
+            display: inline-block; padding-left: 100%; animation: scrollTicker 26s linear infinite;
+            font-weight: 600; color: var(--primary-dark); font-size: 0.93rem;
+        }
+        .ticker-track:hover .ticker-text { animation-play-state: paused; }
+        @keyframes scrollTicker { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
+
+        .container { max-width: 1200px; margin: 30px auto; padding: 0 18px; }
+        .card-box {
+            background: var(--white); border-radius: var(--radius); padding: 28px; margin-bottom: 28px;
+            box-shadow: var(--shadow); border: 1px solid var(--border);
+            border-top-width: 4px; border-top-color: var(--primary);
+        }
+        .section-title {
+            font-family: 'Merriweather', 'Noto Sans Devanagari', serif; color: var(--primary);
+            font-size: 1.45rem; margin-bottom: 16px; padding-bottom: 10px;
+            border-bottom: 2px solid #f1f5f9; display: flex; align-items: center; gap: 10px;
+        }
+        .section-subtitle { color: var(--muted); font-size: 0.95rem; margin-top: -10px; margin-bottom: 18px; }
+
+        .grid-main { display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px; align-items: start; }
+        .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+        @media (max-width: 900px) { .grid-main, .grid-2 { grid-template-columns: 1fr; } }
+
+        .chips { display: flex; flex-wrap: wrap; gap: 9px; margin: 14px 0 22px; }
+        .chip {
+            background: #fef2f2; color: var(--primary); border: 1px solid #fecaca;
+            padding: 6px 13px; border-radius: 6px; font-size: 0.87rem; font-weight: 600;
+        }
+
+        .btn-group { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+        .btn {
+            display: inline-flex; align-items: center; gap: 8px; background: var(--primary);
+            color: var(--white); padding: 11px 22px; border-radius: 7px; text-decoration: none;
+            font-weight: 700; font-size: 0.93rem; transition: all 0.2s ease; border: none; cursor: pointer;
+        }
+        .btn:hover { background: var(--primary-dark); transform: translateY(-1px); }
+        .btn-gold { background: #b45309; color: #fff; }
+        .btn-gold:hover { background: #92400e; }
+        .btn-blue { background: #1d4ed8; color: #fff; }
+        .btn-blue:hover { background: #1e40af; }
+        .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
+        .btn-outline:hover { background: var(--primary); color: #fff; }
+
+        .info-table { width: 100%; border-collapse: collapse; font-size: 0.91rem; }
+        .info-table th, .info-table td { border-bottom: 1px solid var(--border); padding: 9px 10px; text-align: left; vertical-align: top; }
+        .info-table th { color: var(--primary); font-weight: 700; width: 42%; background: #f8fafc; }
+        .info-table tr:last-child th, .info-table tr:last-child td { border-bottom: none; }
+
+        .lead-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-bottom: 24px; }
+        .lead-card {
+            background: #fff1f2; border: 1px solid #fecdd3; border-left: 5px solid var(--primary);
+            padding: 20px; border-radius: 9px;
+        }
+        .lead-card.exec { background: var(--gold-bg); border-color: #fde68a; border-left-color: #b45309; }
+        .role-badge {
+            display: inline-block; background: var(--primary); color: #fff; font-size: 0.75rem;
+            font-weight: 700; padding: 3px 10px; border-radius: 4px; margin-bottom: 8px; letter-spacing: 0.5px;
+        }
+        .lead-card.exec .role-badge { background: #b45309; }
+        .lead-card h4 { font-size: 1.18rem; color: var(--dark); margin-bottom: 4px; }
+        .lead-card p { font-size: 0.92rem; color: #334155; }
+
+        .board-subheading {
+            font-family: 'Merriweather', 'Noto Sans Devanagari', serif;
+            font-size: 1.16rem;
+            color: var(--dark);
+            margin: 26px 0 12px;
+            padding: 7px 14px;
+            background: #f8fafc;
+            border-left: 4px solid var(--gold);
+            border-radius: 4px;
+        }
+        .board-subheading.editorial { border-left-color: var(--primary); background: #fef2f2; color: var(--primary-dark); }
+        .board-subheading.reviewer { border-left-color: #1d4ed8; background: #eff6ff; color: #1e3a8a; }
+
+        .member-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+        .member-card {
+            background: #f8fafc; border: 1px solid var(--border); border-top: 3px solid var(--dark);
+            padding: 18px; border-radius: 8px; transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .member-card.advisory { border-top-color: #b45309; background: #fffdf5; }
+        .member-card.editorial { border-top-color: var(--primary); background: #fffafa; }
+        .member-card.reviewer { border-top-color: #1d4ed8; background: #f8fbff; }
+        .member-card:hover { transform: translateY(-2px); box-shadow: 0 6px 15px rgba(0,0,0,0.06); }
+        .member-card h5 { color: var(--primary); font-size: 1.03rem; margin-bottom: 5px; }
+        .member-card.reviewer h5 { color: #1e3a8a; }
+        .member-card p { font-size: 0.89rem; color: var(--muted); }
+
+        .tabs-nav {
+            display: flex; flex-wrap: wrap; gap: 8px; border-bottom: 2px solid var(--border);
+            padding-bottom: 12px; margin-bottom: 18px;
+        }
+        .tab-btn {
+            background: #f1f5f9; color: var(--slate); border: 1px solid var(--border);
+            padding: 9px 16px; border-radius: 6px; font-weight: 600; font-size: 0.89rem;
+            cursor: pointer; transition: all 0.2s;
+        }
+        .tab-btn:hover { background: #e2e8f0; }
+        .tab-btn.active { background: var(--primary); color: var(--white); border-color: var(--primary); }
+        .tab-panel { display: none; animation: fadeIn 0.25s ease; }
+        .tab-panel.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+        .policy-list { padding-left: 20px; margin-top: 10px; }
+        .policy-list li { margin-bottom: 8px; }
+        .license-box {
+            background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 4px solid #16a34a;
+            padding: 14px 16px; border-radius: 6px; margin-top: 14px; font-size: 0.92rem;
+        }
+
+        .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 16px; }
+        .step-card { background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; padding: 16px; text-align: center; }
+        .step-num {
+            width: 34px; height: 34px; background: var(--primary); color: #fff; border-radius: 50%;
+            display: inline-flex; align-items: center; justify-content: center; font-weight: 700; margin-bottom: 8px;
+        }
+        .step-card h5 { color: var(--dark); margin-bottom: 4px; font-size: 0.98rem; }
+        .step-card p { color: var(--muted); font-size: 0.85rem; }
+
+        .archive-table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+        .archive-table th, .archive-table td { border: 1px solid var(--border); padding: 12px 14px; text-align: left; }
+        .archive-table th { background: var(--slate); color: var(--white); }
+        .status-badge {
+            display: inline-block; background: #dcfce7; color: #166534; font-weight: 700;
+            font-size: 0.8rem; padding: 3px 10px; border-radius: 999px;
+        }
+
+        footer {
+            background: var(--dark); color: #cbd5e1; padding: 40px 20px 22px; margin-top: 40px;
+            border-top: 5px solid var(--gold); font-size: 0.9rem;
+        }
+        .footer-grid {
+            max-width: 1200px; margin: 0 auto; display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px;
+            padding-bottom: 24px; border-bottom: 1px solid #334155;
+        }
+        .footer-grid h4 { color: var(--gold-light); margin-bottom: 12px; font-size: 1.05rem; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 7px; }
+        .footer-links a { color: #cbd5e1; text-decoration: none; transition: color 0.2s; }
+        .footer-links a:hover { color: var(--gold-light); }
+        .footer-bottom { max-width: 1200px; margin: 20px auto 0; text-align: center; color: #94a3b8; font-size: 0.86rem; }
+        .visitor-pill {
+            display: inline-flex; align-items: center; gap: 8px; background: var(--slate);
+            border: 1px solid var(--gold); padding: 7px 18px; border-radius: 999px;
+            color: var(--gold-light); font-weight: 700; font-size: 0.95rem; margin-bottom: 12px;
+        }
+        .visitor-pill span { color: #fff; font-size: 1.05rem; }
+
+        /* Unique Current Issue Showcase & Front Page Preview */
+        .issue-showcase {
+            display: grid;
+            grid-template-columns: 230px 1fr;
+            gap: 26px;
+            background: linear-gradient(135deg, #fffdf9 0%, #fff1f2 100%);
+            border: 1px solid #fecdd3;
+            border-left: 5px solid var(--gold);
+            border-radius: 10px;
+            padding: 22px;
+            margin-bottom: 22px;
+            align-items: center;
+        }
+        @media (max-width: 720px) {
+            .issue-showcase {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .issue-cover-wrap {
+                margin: 0 auto;
+            }
+            .issue-meta-badges {
+                justify-content: center;
+            }
+        }
+        .issue-cover-wrap {
+            position: relative;
+            width: 220px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 12px 24px rgba(107, 17, 17, 0.25);
+            border: 3px solid var(--gold);
+            background: var(--primary-dark);
+            cursor: pointer;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .issue-cover-wrap:hover {
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 16px 32px rgba(107, 17, 17, 0.35);
+        }
+        .issue-cover-wrap img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .cover-zoom-badge {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(15, 23, 42, 0.85);
+            color: var(--gold-light);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 6px;
+            text-align: center;
+            letter-spacing: 0.3px;
+        }
+        .issue-details h4 {
+            font-family: 'Merriweather', 'Noto Sans Devanagari', serif;
+            color: var(--primary);
+            font-size: 1.35rem;
+            margin-bottom: 6px;
+        }
+        .issue-meta-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 10px 0 14px;
+        }
+        .meta-chip {
+            background: var(--white);
+            border: 1px solid var(--border);
+            color: var(--slate);
+            padding: 4px 11px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+        /* Lightbox Modal for Full Cover View */
+        .cover-modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.88);
+            backdrop-filter: blur(4px);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .cover-modal.open {
+            display: flex;
+        }
+        .cover-modal-content {
+            position: relative;
+            max-width: 520px;
+            width: 100%;
+            text-align: center;
+        }
+        .cover-modal-content img {
+            width: 100%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 8px;
+            border: 3px solid var(--gold);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+        .cover-modal-close {
+            position: absolute;
+            top: -14px;
+            right: -14px;
+            background: var(--primary);
+            color: #fff;
+            border: 2px solid var(--gold);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            line-height: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div class="topbar-badges">
+                <span>📧 <a href="mailto:editor@biharshodhpath.in">editor@biharshodhpath.in</a></span>
+                <span>📞 <a href="tel:+919122762929">+91-9122762929</a></span>
+            </div>
+            <div class="topbar-badges">
+                <span><strong>e-ISSN:</strong> Applied (Online Only)</span>
+                <span><strong>Access:</strong> Open Access (CC BY 4.0)</span>
+            </div>
+        </div>
+    </div>
+
+    <header id="home">
+        <div class="header-inner">
+            <div class="logo-wrap">
+                <img src="image_d5ab2460.png" alt="Bihar Shodh Path Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="logo-fallback" style="display:none;">BSP</span>
+            </div>
+            <h1>BIHAR SHODH PATH</h1>
+            <h2>बिहार शोध पथ</h2>
+            <p class="tagline">A Half-Yearly, Double-Blind Peer-Reviewed, Refereed &amp; Open-Access Research Journal Dedicated Exclusively to Social Sciences</p>
+            <div class="header-pills">
+                <span class="pill">📚 Social Sciences Only</span>
+                <span class="pill">📅 Half-Yearly (Jan–Jun &amp; Jul–Dec)</span>
+                <span class="pill">🌐 Hindi &amp; English</span>
+                <span class="pill">💻 Online Only (e-Print)</span>
+                <span class="pill">✅ COPE Compliant</span>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-inner">
+            <a href="#home">Home</a>
+            <a href="#about">Aim &amp; Scope</a>
+            <a href="#editorial">Editorial Board</a>
+            <a href="#advisory">Advisory Board</a>
+            <a href="#reviewers">Review Board</a>
+            <a href="#policies">Policies &amp; Ethics</a>
+            <a href="#guidelines">Author Guidelines</a>
+            <a href="#archives">Archives</a>
+            <a href="#submit">Submit Paper</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="ticker">
+        <div class="ticker-inner">
+            <span class="ticker-tag">CALL FOR PAPERS</span>
+            <div class="ticker-track">
+                <span class="ticker-text">📢 बिहार शोध पथ (Vol. 1, Issue 1: जनवरी – जून 2027) के आगामी छमाही अंक हेतु सामाजिक विज्ञान (हिंदी एवं अंग्रेजी) के मौलिक एवं अप्रकाशित शोध पत्र आमंत्रित हैं। अपना शोध पत्र editor@biharshodhpath.in पर भेजें।</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <div class="grid-main" id="about">
+            <div class="card-box">
+                <h3 class="section-title">Welcome to Bihar Shodh Path (बिहार शोध पथ)</h3>
+                <p><strong>Bihar Shodh Path (बिहार शोध पथ)</strong> is a half-yearly, peer-reviewed, refereed, open-access academic journal dedicated exclusively to the field of <strong>Social Sciences</strong>. Published in both <strong>Hindi and English</strong>, it provides a credible scholarly platform for faculty members, researchers, and academicians to publish original research papers, review articles, and empirical field studies.</p>
+                <p style="margin-top:12px;"><strong style="color:var(--primary);">Covered Disciplines (केवल सामाजिक विज्ञान विषय):</strong></p>
+                <div class="chips">
+                    <span class="chip">राजनीति विज्ञान (Political Science)</span>
+                    <span class="chip">समाजशास्त्र (Sociology)</span>
+                    <span class="chip">इतिहास (History)</span>
+                    <span class="chip">अर्थशास्त्र (Economics)</span>
+                    <span class="chip">भूगोल (Geography)</span>
+                    <span class="chip">लोक प्रशासन (Public Administration)</span>
+                    <span class="chip">मनोविज्ञान (Psychology)</span>
+                </div>
+                <div class="btn-group">
+                    <a href="#submit" class="btn">Submit Research Paper →</a>
+                    <a href="#policies" class="btn btn-outline">Read Journal Policies</a>
+                </div>
+            </div>
+
+            <div class="card-box">
+                <h3 class="section-title">Journal Snapshot</h3>
+                <table class="info-table">
+                    <tr><th>Journal Title</th><td><strong>Bihar Shodh Path (बिहार शोध पथ)</strong></td></tr>
+                    <tr><th>Short Name</th><td>BSP</td></tr>
+                    <tr><th>Year of Starting</th><td>2027</td></tr>
+                    <tr><th>e-ISSN Status</th><td>Applied (आवेदित - Online Only)</td></tr>
+                    <tr><th>Subject Category</th><td>Social Sciences Only</td></tr>
+                    <tr><th>Frequency</th><td>Half-Yearly (Jan–Jun &amp; Jul–Dec)</td></tr>
+                    <tr><th>Languages</th><td>Hindi &amp; English</td></tr>
+                    <tr><th>Review Process</th><td>Double-Blind Peer Review</td></tr>
+                    <tr><th>Mode / Format</th><td><strong>Online Only (e-Print / e-Journal)</strong><br>Open Access (CC BY 4.0)</td></tr>
+                    <tr><th>Editor-in-Chief</th><td>Dr. Saddam Hussain</td></tr>
+                    <tr><th>Publisher</th><td>Bihar Shodh Path, Saran (Bihar)</td></tr>
+                    <tr><th>Official Website</th><td>https://biharshodhpath.in</td></tr>
+                    <tr><th>Official Email</th><td><a href="mailto:editor@biharshodhpath.in" style="color:var(--primary);text-decoration:none;font-weight:600;">editor@biharshodhpath.in</a></td></tr>
+                </table>
+            </div>
+        </div>
+
+        <!-- Leadership + Advisory + Editorial + Review Boards -->
+        <div class="card-box" id="editorial">
+            <h3 class="section-title">Journal Boards (सलाहकार, संपादकीय एवं समीक्षा मंडल)</h3>
+            <p class="section-subtitle">Distinguished academicians, professors, and scholars guiding the quality, ethics, and double-blind peer-review process of Bihar Shodh Path.</p>
+
+            <!-- Editor-in-Chief & Executive Assistant -->
+            <div class="lead-grid">
+                <div class="lead-card">
+                    <span class="role-badge">EDITOR-IN-CHIEF (प्रधान संपादक)</span>
+                    <h4>Dr. Saddam Hussain (डॉ. सद्दाम हुसैन)</h4>
+                    <p><strong>Department of Political Science</strong><br>
+                    Government Degree College, Maker (Saran), Bihar<br>
+                    Mobile / WhatsApp: +91-9122762929<br>
+                    Email: <a href="mailto:editor@biharshodhpath.in" style="color:var(--primary);font-weight:600;">editor@biharshodhpath.in</a></p>
+                </div>
+                <div class="lead-card exec">
+                    <span class="role-badge">EXECUTIVE ASSISTANT (कार्यकारी सहायक)</span>
+                    <h4>Mr. Rupesh Kumar (मि. रूपेश कुमार)</h4>
+                    <p><strong>Research Scholar</strong><br>
+                    Patliputra University (PPU), Patna, Bihar<br>
+                    Mobile / WhatsApp: +91-9693222146</p>
+                </div>
+            </div>
+
+            <!-- Advisory Board -->
+            <h4 class="board-subheading" id="advisory">Advisory Board (सलाहकार मंडल)</h4>
+            <div class="member-grid">
+                <div class="member-card advisory">
+                    <h5>Prof. Md. Aalamgeer (प्रो. मो. आलमगीर)</h5>
+                    <p>Hon'ble Vice-Chancellor, Maulana Mazharul Haque Arabic &amp; Persian University (MMHAPU), Patna, Bihar</p>
+                </div>
+                <div class="member-card advisory">
+                    <h5>Prof. Jitendra Narayan (प्रो. जितेंद्र नारायण)</h5>
+                    <p>Vice-Chairman, Indian Institute of Public Administration (IIPA), Bihar Regional Branch</p>
+                </div>
+                <div class="member-card advisory">
+                    <h5>Prof. Jay Kumar Jha (प्रो. जय कुमार झा)</h5>
+                    <p>Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card advisory">
+                    <h5>Prof. Mustaque Ahmad (प्रो. मुश्ताक अहमद)</h5>
+                    <p>Department of Urdu, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card advisory">
+                    <h5>Dr. Ghanshyam Roy (डॉ. घनश्याम राय)</h5>
+                    <p>Associate Professor, Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+            </div>
+
+            <!-- Editorial Board -->
+            <h4 class="board-subheading editorial">Editorial Board (संपादकीय मंडल)</h4>
+            <div class="member-grid">
+                <div class="member-card editorial">
+                    <h5>Prof. Muneshwar Yadav (प्रो. मुनेश्वर यादव)</h5>
+                    <p>Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card editorial">
+                    <h5>Prof. Kedar Prasad Gupta (प्रो. केदार प्रसाद गुप्ता)</h5>
+                    <p>Department of Political Science, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+                <div class="member-card editorial">
+                    <h5>Dr. Prachi Kumari (डॉ. प्राची कुमारी)</h5>
+                    <p>Department of Political Science, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+                <div class="member-card editorial">
+                    <h5>Dr. Nitu Kumari (डॉ. नीतू कुमारी)</h5>
+                    <p>Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card editorial">
+                    <h5>Dr. Anamika Shilpi (डॉ. अनामिका शिल्पी)</h5>
+                    <p>Assistant Professor, Department of Hindi, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+            </div>
+
+            <!-- Review Board / Peer Reviewers -->
+            <h4 class="board-subheading reviewer" id="reviewers">Review Board / Peer Reviewers (समीक्षा मंडल)</h4>
+            <div class="member-grid">
+                <div class="member-card reviewer">
+                    <h5>Dr. Raghuveer Kumar Ranjan (डॉ. रघुवीर कुमार रंजन)</h5>
+                    <p>Assistant Professor, Department of Political Science, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Md. Jamshaid Alam (डॉ. मो. जमशेद आलम)</h5>
+                    <p>HOD, Department of Political Science, Millat College, Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Ashish Bariyar (डॉ. आशीष बरियार)</h5>
+                    <p>Assistant Professor, C. M. College, Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Husn Ara (डॉ. हुस्न आरा)</h5>
+                    <p>HOD, Department of Political Science, L. K. V. D. College, Tajpur, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Masrur Alam (डॉ. मसरूर आलम)</h5>
+                    <p>Assistant Professor, Department of Economics, Lalit Narayan Mithila University (LNMU), Darbhanga, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Mahfooz Alam (डॉ. महफूज़ आलम)</h5>
+                    <p>Assistant Professor, Department of Political Science, Tilka Manjhi Bhagalpur University (TMBU), Bhagalpur, Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Diksha Thakur (डॉ. दीक्षा ठाकुर)</h5>
+                    <p>Assistant Professor, Department of Hindi, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Muzahid Ansari (डॉ. मुजाहिद अंसारी)</h5>
+                    <p>Assistant Professor, Department of Sociology, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+                <div class="member-card reviewer">
+                    <h5>Dr. Sayan Das (डॉ. सायान दास)</h5>
+                    <p>Assistant Professor, Department of English, Jai Prakash University (JPU), Chapra (Saran), Bihar</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-box" id="policies">
+            <h3 class="section-title">Journal Policies, Ethics &amp; Legal Compliance (नीतियाँ एवं कानूनी प्रणाली)</h3>
+            <p class="section-subtitle">Bihar Shodh Path adheres strictly to international publication ethics (COPE), open-access standards, and transparent peer-review policies.</p>
+
+            <div class="tabs-nav" role="tablist">
+                <button class="tab-btn active" onclick="openTab(event, 'tab-ethics')">Publication Ethics</button>
+                <button class="tab-btn" onclick="openTab(event, 'tab-review')">Peer-Review Policy</button>
+                <button class="tab-btn" onclick="openTab(event, 'tab-plagiarism')">Plagiarism Policy</button>
+                <button class="tab-btn" onclick="openTab(event, 'tab-copyright')">Open Access &amp; Copyright</button>
+                <button class="tab-btn" onclick="openTab(event, 'tab-retraction')">Correction &amp; Privacy</button>
+                <button class="tab-btn" onclick="openTab(event, 'tab-archiving')">Digital Archiving (e-Journal)</button>
+            </div>
+
+            <div id="tab-ethics" class="tab-panel active">
+                <h4>प्रकाशन नैतिकता एवं कदाचार विवरण (Publication Ethics &amp; Malpractice Statement)</h4>
+                <p><strong>Bihar Shodh Path</strong> follows the core practices of the <strong>Committee on Publication Ethics (COPE)</strong> to maintain the highest standards of academic integrity.</p>
+                <ul class="policy-list">
+                    <li><strong>Editors' Responsibility:</strong> Editorial decisions are based solely on academic merit, originality, and relevance to Social Sciences—without discrimination based on race, gender, religion, or institutional affiliation.</li>
+                    <li><strong>Authors' Responsibility:</strong> Authors must submit strictly original work, cite all sources properly, avoid simultaneous submission to multiple journals, and disclose any conflicts of interest.</li>
+                    <li><strong>Reviewers' Responsibility:</strong> Reviewers must treat manuscripts as confidential documents and provide objective, constructive feedback free from personal bias.</li>
+                </ul>
+            </div>
+
+            <div id="tab-review" class="tab-panel">
+                <h4>डबल-ब्लाइंड पीयर-रिव्यू प्रक्रिया (Double-Blind Peer-Review Policy)</h4>
+                <p>Every manuscript submitted to <strong>Bihar Shodh Path</strong> undergoes a rigorous evaluation to ensure scholarly quality:</p>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-num">1</div>
+                        <h5>Initial Screening</h5>
+                        <p>Editor checks scope, formatting, and plagiarism (&lt;10%).</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">2</div>
+                        <h5>Blind Review</h5>
+                        <p>Sent to 2 independent subject experts with identities concealed.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">3</div>
+                        <h5>Editorial Decision</h5>
+                        <p>Accept, Minor/Major Revision, or Reject based on reviewer reports.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">4</div>
+                        <h5>Publication</h5>
+                        <p>Final formatted PDF published online in Open Access archive.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-plagiarism" class="tab-panel">
+                <h4>साहित्यिक चोरी नीति (Anti-Plagiarism Policy)</h4>
+                <p>Originality is the cornerstone of research. All submitted manuscripts are checked for similarity using standard plagiarism detection software before review.</p>
+                <ul class="policy-list">
+                    <li><strong>Acceptable Limit:</strong> Similarity index must be <strong>below 10%</strong> (excluding bibliography/references).</li>
+                    <li><strong>10% to 20%:</strong> Manuscript is returned to the author for mandatory revision and proper citation.</li>
+                    <li><strong>Above 20% or Self-Plagiarism:</strong> Immediate rejection. In severe cases, the author may be barred from submitting future papers.</li>
+                </ul>
+            </div>
+
+            <div id="tab-copyright" class="tab-panel">
+                <h4>ओपन एक्सेस एवं कॉपीराइट नीति (Open Access &amp; Copyright Policy)</h4>
+                <p><strong>Bihar Shodh Path</strong> is an Open-Access journal: all published articles are freely available online to readers, scholars, and institutions without subscription charges.</p>
+                <div class="license-box">
+                    <strong>Creative Commons License:</strong> Articles are licensed under the <strong>Creative Commons Attribution 4.0 International License (CC BY 4.0)</strong>. Readers are free to read, download, copy, share, and cite the work with proper attribution to the original author and journal.
+                </div>
+                <ul class="policy-list">
+                    <li><strong>Copyright Retention:</strong> Authors retain moral rights over their work while granting Bihar Shodh Path the right of first publication.</li>
+                    <li><strong>Legal Disclaimer:</strong> Views, opinions, and data presented in published papers are solely those of the respective authors and do not necessarily reflect the views of the Editor-in-Chief or Publisher.</li>
+                </ul>
+            </div>
+
+            <div id="tab-retraction" class="tab-panel">
+                <h4>सुधार, प्रत्याहार एवं गोपनीयता नीति (Correction, Retraction &amp; Privacy Statement)</h4>
+                <ul class="policy-list">
+                    <li><strong>Correction &amp; Retraction:</strong> If a serious error or ethical violation (such as plagiarism or fabricated data) is discovered post-publication, the journal will issue a formal Corrigendum or Retraction Notice linking to the original article.</li>
+                    <li><strong>Appeals &amp; Complaints:</strong> Authors or readers may submit formal complaints regarding editorial decisions or ethics directly to <a href="mailto:editor@biharshodhpath.in" style="color:var(--primary);font-weight:600;">editor@biharshodhpath.in</a>.</li>
+                    <li><strong>Privacy Statement:</strong> Names, email addresses, and phone numbers collected through this site are used strictly for the journal's academic and communication purposes and are never sold or shared with third parties.</li>
+                </ul>
+            </div>
+
+            <div id="tab-archiving" class="tab-panel">
+                <h4>डिजिटल संरक्षण एवं ऑनलाइन आर्काइविंग नीति (Digital Archiving &amp; Preservation Policy)</h4>
+                <p><strong>Bihar Shodh Path</strong> is strictly an <strong>Online-Only (e-Print / e-Journal)</strong> publication. To ensure permanent accessibility of all published research papers, the journal follows these e-publishing practices:</p>
+                <ul class="policy-list">
+                    <li><strong>Permanent Open Access:</strong> Every published volume, issue, and individual article is permanently hosted online in downloadable PDF format at <em>https://biharshodhpath.in</em> without any subscription paywall.</li>
+                    <li><strong>Backup &amp; Preservation:</strong> Regular cloud backups of all published issues and metadata are maintained to protect against data loss or website downtime.</li>
+                    <li><strong>DOI &amp; Metadata Readiness:</strong> Each article carries standardized bibliographic metadata (Title, Authors, Abstract, Keywords, Volume, Issue, and Roman/English References) suitable for academic indexing (Google Scholar, DOAJ, Crossref).</li>
+                    <li><strong>No Print Edition:</strong> The journal does not issue a physical print version; all official copies are issued digitally as e-Prints with full citation details.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="grid-2">
+            <div class="card-box" id="guidelines">
+                <h3 class="section-title">Author Guidelines (लेखक निर्देश)</h3>
+                <ul class="policy-list">
+                    <li><strong>विषय क्षेत्र:</strong> शोध पत्र केवल सामाजिक विज्ञान (Social Sciences) से संबंधित व पूर्णतः मौलिक होना चाहिए।</li>
+                    <li><strong>फ़ाइल फ़ॉर्मेट:</strong> केवल MS Word (.doc / .docx) फॉर्मेट में ही पेपर भेजें।</li>
+                    <li><strong>फ़ॉन्ट व आकार:</strong> हिंदी हेतु <em>Mangal / Unicode (14 pt)</em> तथा अंग्रेजी हेतु <em>Times New Roman (12 pt)</em>, लाइन स्पेसिंग 1.5 का प्रयोग करें।</li>
+                    <li><strong>शब्द सीमा:</strong> 2,500 से 4,500 शब्दों के बीच (अधिकतम 10 पृष्ठ)।</li>
+                    <li><strong>अनिवार्य संरचना:</strong> शीर्षक, लेखक का नाम/पद/संस्थान/ईमेल, <strong>150–200 शब्दों का सारांश (Abstract)</strong>, 4–5 मुख्य शब्द (Keywords), मुख्य लेख एवं <strong>APA/MLA शैली</strong> में संदर्भ सूची।</li>
+                </ul>
+            </div>
+
+            <div class="card-box" id="submit">
+                <h3 class="section-title">Submit Paper &amp; Downloads (पेपर जमा करें)</h3>
+                <p>आप अपना शोध पत्र (MS Word फॉर्मेट में) नीचे दिए गए किसी भी माध्यम से जमा कर सकते हैं:</p>
+
+                <div style="background:#f8fafc;border:1px solid var(--border);border-radius:8px;padding:16px;margin:14px 0;">
+                    <p style="margin-bottom:8px;"><strong>1. आधिकारिक ईमेल द्वारा:</strong></p>
+                    <a href="mailto:editor@biharshodhpath.in?subject=Research%20Paper%20Submission%20-%20Bihar%20Shodh%20Path" class="btn">📧 Send via Email</a>
+                    <p style="font-size:0.86rem;color:var(--muted);margin-top:6px;">Email: editor@biharshodhpath.in</p>
+                </div>
+
+                <div style="background:#f8fafc;border:1px solid var(--border);border-radius:8px;padding:16px;margin-bottom:14px;">
+                    <p style="margin-bottom:8px;"><strong>2. ऑनलाइन Google Form द्वारा:</strong></p>
+                    <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" rel="noopener noreferrer" class="btn btn-blue">📄 Upload Paper via Google Form</a>
+                </div>
+
+                <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:16px;">
+                    <p style="margin-bottom:8px;"><strong>3. आवश्यक फॉर्म्स डाउनलोड करें (Downloads):</strong></p>
+                    <div class="btn-group">
+                        <a href="copyright-form.pdf" download class="btn btn-gold">⬇ Copyright Form</a>
+                        <a href="peer-review-form.pdf" download class="btn btn-outline">⬇ Reviewer Form</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-box" id="archives">
+            <h3 class="section-title">Current Issue &amp; Archives (आगामी एवं प्रकाशित अंक)</h3>
+            <p class="section-subtitle">Bihar Shodh Path के प्रथम ऑनलाइन (e-Print) अंक का आवरण पृष्ठ (Front Page) एवं वर्तमान स्थिति।</p>
+
+            <div class="issue-showcase">
+                <div class="issue-cover-wrap" onclick="openCoverModal()" title="कवर पेज बड़ा करके देखें">
+                    <img src="cover-vol1-issue1.png" alt="Bihar Shodh Path Vol 1 Issue 1 Cover Page" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 420%22><rect width=%22300%22 height=%22420%22 fill=%22%236b1111%22/><rect x=%2212%22 y=%2212%22 width=%22276%22 height=%22396%22 fill=%22none%22 stroke=%22%23d4af37%22 stroke-width=%224%22/><text x=%22150%22 y=%22155%22 font-family=%22serif%22 font-size=%2222%22 font-weight=%22bold%22 fill=%22%23fde047%22 text-anchor=%22middle%22>BIHAR SHODH PATH</text><text x=%22150%22 y=%22195%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>बिहार शोध पथ</text><text x=%22150%22 y=%22260%22 font-family=%22sans-serif%22 font-size=%2214%22 fill=%22%23d4af37%22 text-anchor=%22middle%22>Vol. 1, Issue 1</text><text x=%22150%22 y=%22285%22 font-family=%22sans-serif%22 font-size=%2212%22 fill=%22%23fef3c7%22 text-anchor=%22middle%22>January – June 2027</text></svg>';">
+                    <div class="cover-zoom-badge">🔍 बड़ा करके देखें (Zoom)</div>
+                </div>
+
+                <div class="issue-details">
+                    <span class="status-badge" style="margin-bottom:8px;">● Call for Papers Open (शोध पत्र आमंत्रण जारी)</span>
+                    <h4>Volume 1, Issue 1 (जनवरी – जून 2027)</h4>
+                    <p>सामाजिक विज्ञान के मौलिक, अप्रकाशित एवं पीयर-रिव्यूड शोध पत्रों हेतु प्रथम ऑनलाइन (<strong>e-Print</strong>) अंक के लिए सबमिशन खुला है। कवर पेज पर क्लिक करके आप पूरा आवरण पृष्ठ देख सकते हैं।</p>
+                    <div class="issue-meta-badges">
+                        <span class="meta-chip">💻 Online Only (e-Print)</span>
+                        <span class="meta-chip">🌐 Hindi &amp; English</span>
+                        <span class="meta-chip">📑 Social Sciences</span>
+                        <span class="meta-chip">🔓 Open Access (CC BY 4.0)</span>
+                    </div>
+                    <div class="btn-group">
+                        <a href="#submit" class="btn">Submit Paper for This Issue →</a>
+                        <button type="button" class="btn btn-gold" onclick="openCoverModal()">👁 View Full Front Page</button>
+                    </div>
+                </div>
+            </div>
+
+            <table class="archive-table">
+                <thead>
+                    <tr>
+                        <th>Volume &amp; Issue</th>
+                        <th>Publication Period</th>
+                        <th>Front Page</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Vol. 1, Issue 1</strong><br><span style="font-size:0.83rem;color:var(--muted);">Online e-Print Edition</span></td>
+                        <td>January – June 2027</td>
+                        <td><button type="button" onclick="openCoverModal()" style="background:none;border:none;color:#1d4ed8;font-weight:700;cursor:pointer;text-decoration:underline;font-size:0.9rem;">📄 Front Page देखें</button></td>
+                        <td><span class="status-badge">Call for Papers Open</span></td>
+                        <td>
+                            <a href="#submit" style="color:var(--primary);font-weight:700;text-decoration:none;">Submit Paper →</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div>
+                <h4>Editor-in-Chief &amp; Publisher</h4>
+                <p><strong>Dr. Saddam Hussain (डॉ. सद्दाम हुसैन)</strong><br>
+                Department of Political Science<br>
+                Government Degree College, Maker (Saran), Bihar<br>
+                Phone / WhatsApp: +91-9122762929<br>
+                Email: <a href="mailto:editor@biharshodhpath.in" style="color:var(--gold-light);text-decoration:none;">editor@biharshodhpath.in</a></p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">Aim &amp; Scope</a></li>
+                    <li><a href="#editorial">Editorial Board</a></li>
+                    <li><a href="#advisory">Advisory Board</a></li>
+                    <li><a href="#reviewers">Review Board</a></li>
+                    <li><a href="#policies">Ethics, Plagiarism &amp; Copyright</a></li>
+                    <li><a href="#guidelines">Author Guidelines</a></li>
+                    <li><a href="#archives">Archives &amp; Current Issue</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Journal Information</h4>
+                <p><strong>Bihar Shodh Path (बिहार शोध पथ)</strong><br>
+                Half-Yearly Online (e-Print) Research Journal<br>
+                Subject: Social Sciences Only<br>
+                URL: https://biharshodhpath.in<br>
+                License: CC BY 4.0 Open Access</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="visitor-pill">
+                👁️ Total Visitors (कुल दर्शक): <span id="visitor-count">...</span>
+            </div>
+            <p>Copyright &copy; 2027 Bihar Shodh Path (बिहार शोध पथ). All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function openTab(evt, tabId) {
+            const panels = document.querySelectorAll('.tab-panel');
+            const buttons = document.querySelectorAll('.tab-btn');
+            panels.forEach(p => p.classList.remove('active'));
+            buttons.forEach(b => b.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            evt.currentTarget.classList.add('active');
+        }
+
+        (function() {
+            const countEl = document.getElementById('visitor-count');
+            const apiUrl = 'https://api.counterapi.dev/v1/biharshodhpath/visits/up';
+
+            fetch(apiUrl)
+                .then(response => {
+                    if (!response.ok) throw new Error('API Error');
+                    return response.json();
+                })
+                .then(data => {
+                    if (data && typeof data.count === 'number') {
+                        countEl.innerText = data.count.toLocaleString('en-IN');
+                    } else {
+                        throw new Error('Invalid Data');
+                    }
+                })
+                .catch(() => {
+                    let localCount = parseInt(localStorage.getItem('bsp_visitor_count') || '101', 10);
+                    if (!sessionStorage.getItem('bsp_visited')) {
+                        localCount += 1;
+                        localStorage.setItem('bsp_visitor_count', localCount);
+                        sessionStorage.setItem('bsp_visited', 'true');
+                    }
+                    countEl.innerText = localCount.toLocaleString('en-IN');
+                });
+        })();
+    </script>
+
+    <!-- Full Front Page Modal -->
+    <div id="coverModal" class="cover-modal" onclick="closeCoverModal(event)">
+        <div class="cover-modal-content">
+            <button type="button" class="cover-modal-close" onclick="closeCoverModal()" aria-label="Close">&times;</button>
+            <img src="cover-vol1-issue1.png" alt="Bihar Shodh Path Vol 1 Issue 1 Full Cover Page" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 420%22><rect width=%22300%22 height=%22420%22 fill=%22%236b1111%22/><rect x=%2212%22 y=%2212%22 width=%22276%22 height=%22396%22 fill=%22none%22 stroke=%22%23d4af37%22 stroke-width=%224%22/><text x=%22150%22 y=%22155%22 font-family=%22serif%22 font-size=%2222%22 font-weight=%22bold%22 fill=%22%23fde047%22 text-anchor=%22middle%22>BIHAR SHODH PATH</text><text x=%22150%22 y=%22195%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>बिहार शोध पथ</text><text x=%22150%22 y=%22260%22 font-family=%22sans-serif%22 font-size=%2214%22 fill=%22%23d4af37%22 text-anchor=%22middle%22>Vol. 1, Issue 1</text><text x=%22150%22 y=%22285%22 font-family=%22sans-serif%22 font-size=%2212%22 fill=%22%23fef3c7%22 text-anchor=%22middle%22>January – June 2027</text></svg>';">
+        </div>
+    </div>
+
+    <script>
+        function openCoverModal() {
+            document.getElementById('coverModal').classList.add('open');
+        }
+        function closeCoverModal(e) {
+            if (!e || e.target.id === 'coverModal' || e.target.classList.contains('cover-modal-close')) {
+                document.getElementById('coverModal').classList.remove('open');
+            }
+        }
+    </script>
+</body>
+</html>
